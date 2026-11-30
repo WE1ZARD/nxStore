@@ -728,8 +728,8 @@
             "title": "Switch Frame Tap",
             "description": "USB 串流录屏, 支持1080P 60FPS",
             "author": "TomasUribe",
-            "version": "0.7.24-beta5",
-            "crc32": "830f4644",
+            "version": "0.7.24-beta6",
+            "crc32": "8f2ae5f1",
             "github_url": "https://github.com/TomasUribe/switch-frame-tap"
         },
         {
@@ -789,8 +789,8 @@
             "title": "红果冻",
             "description": "第三方红果短剧",
             "author": "雨天rain",
-            "version": "2.4.295",
-            "crc32": "a3868318",
+            "version": "2.4.296",
+            "crc32": "27fc0a14",
             "github_url": "https://github.com/zys123444444-dotcom/zys123444444-dotcom.github.io"
         },
         {
@@ -799,8 +799,8 @@
             "title": "番茄冻小说",
             "description": "第三方番茄小说",
             "author": "雨天rain",
-            "version": "2.9.507",
-            "crc32": "c155b2a4",
+            "version": "2.9.512",
+            "crc32": "030cb29a",
             "github_url": "https://github.com/zys123444444-dotcom/zys123444444-dotcom.github.io"
         },
         {
