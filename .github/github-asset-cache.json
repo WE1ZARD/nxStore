@@ -117,8 +117,8 @@
             "asset_id": 650146286
         },
         "Vita3K-nx": {
-            "version": "1.4.3",
-            "asset_id": 788110629
+            "version": "1.4.4",
+            "asset_id": 832499951
         },
         "WIZBOX": {
             "version": "2.6.1",
@@ -157,8 +157,8 @@
             "asset_id": 558400183
         },
         "fanqiedong": {
-            "version": "2.9.646",
-            "asset_id": 831141665
+            "version": "2.9.650",
+            "asset_id": 831900791
         },
         "hongguodong": {
             "version": "2.4.302",
@@ -185,8 +185,8 @@
             "asset_id": 672209159
         },
         "switch-frame-tap": {
-            "version": "0.7.26",
-            "asset_id": 830408142
+            "version": "0.7.27-beta1",
+            "asset_id": 833014331
         },
         "sys-clk": {
             "version": "3.5.1",
