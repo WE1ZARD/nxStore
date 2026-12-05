@@ -652,8 +652,8 @@
             "title": "ANIMEX",
             "description": "多源在线动漫影视播放器",
             "author": "凉菜LINKO",
-            "version": "1.0.8",
-            "crc32": "30a8881f",
+            "version": "1.0.9",
+            "crc32": "555d0873",
             "github_url": "https://github.com/cuijunhao20000307-web/-ANIMEX-Release"
         },
         {
@@ -758,8 +758,8 @@
             "title": "TOMOD",
             "description": "游戏模组管理器",
             "author": "TOM",
-            "version": "4.3.3",
-            "crc32": "05bf3823"
+            "version": "4.4.3",
+            "crc32": "5d50e94b"
         },
         {
             "name": "Loopy",
@@ -799,8 +799,8 @@
             "title": "番茄冻小说",
             "description": "第三方番茄小说",
             "author": "雨天rain",
-            "version": "2.9.687",
-            "crc32": "8f687566",
+            "version": "2.9.688",
+            "crc32": "86ec92b6",
             "github_url": "https://github.com/zys123444444-dotcom/zys123444444-dotcom.github.io"
         },
         {
