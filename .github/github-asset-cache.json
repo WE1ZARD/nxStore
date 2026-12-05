@@ -157,12 +157,12 @@
             "asset_id": 558400183
         },
         "fanqiedong": {
-            "version": "2.9.665",
-            "asset_id": 833857778
+            "version": "2.9.687",
+            "asset_id": 837041793
         },
         "hongguodong": {
-            "version": "2.4.302",
-            "asset_id": 831192745
+            "version": "2.4.303",
+            "asset_id": 836108963
         },
         "mangadex-reader": {
             "version": "1.0.4",
@@ -193,8 +193,8 @@
             "asset_id": 671603698
         },
         "sys-con": {
-            "version": "2.1.2",
-            "asset_id": 794577767
+            "version": "2.1.3",
+            "asset_id": 835901594
         },
         "sys-env": {
             "version": "1.1.0",
