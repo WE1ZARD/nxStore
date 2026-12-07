@@ -154,7 +154,7 @@
             "name": "AIO",
             "category": "sys",
             "title": "AIO",
-            "description": "小章鱼大气层整合包",
+            "description": "大气层整合包 Magic-Suite",
             "author": "WE1ZARD",
             "version": "12.2.4",
             "check_init": true,
@@ -652,8 +652,8 @@
             "title": "ANIMEX",
             "description": "多源在线动漫影视播放器",
             "author": "凉菜LINKO",
-            "version": "1.1.3-beta.38",
-            "crc32": "0f49ee41",
+            "version": "2.0.0",
+            "crc32": "52c5078b",
             "github_url": "https://github.com/cuijunhao20000307-web/-ANIMEX-Release"
         },
         {
