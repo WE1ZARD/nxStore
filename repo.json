@@ -230,9 +230,9 @@
             "title": "akira",
             "description": "PS4 & 5 串流工具",
             "author": "xlanor",
-            "version": "1.0.6",
+            "version": "1.0.7",
             "github_url": "https://github.com/xlanor/akira",
-            "crc32": "28176dda"
+            "crc32": "d8605003"
         },
         {
             "name": "dvr-patches",
@@ -652,8 +652,8 @@
             "title": "ANIMEX",
             "description": "多源在线动漫影视播放器",
             "author": "凉菜LINKO",
-            "version": "2.0.0",
-            "crc32": "52c5078b",
+            "version": "2.0.1-beta.5",
+            "crc32": "8b94372d",
             "github_url": "https://github.com/cuijunhao20000307-web/-ANIMEX-Release"
         },
         {
