@@ -154,7 +154,7 @@
             "name": "AIO",
             "category": "sys",
             "title": "AIO",
-            "description": "大气层整合包 Magic-Suite",
+            "description": "小章鱼大气层整合包",
             "author": "WE1ZARD",
             "version": "12.2.4",
             "check_init": true,
