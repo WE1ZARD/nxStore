@@ -5,8 +5,8 @@
             "asset_id": 775522471
         },
         "ANIMEX": {
-            "version": "2.0.2-beta.1",
-            "asset_id": 853093684
+            "version": "2.0.2-beta.6",
+            "asset_id": 858174735
         },
         "Aurora": {
             "version": "12.2.7261",
@@ -185,8 +185,8 @@
             "asset_id": 672209159
         },
         "switch-frame-tap": {
-            "version": "0.7.27-beta1",
-            "asset_id": 833014331
+            "version": "0.7.27-beta2",
+            "asset_id": 856708193
         },
         "sys-clk": {
             "version": "3.5.1",

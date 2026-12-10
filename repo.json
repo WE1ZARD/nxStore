@@ -653,8 +653,8 @@
             "title": "ANIMEX",
             "description": "多源在线动漫影视播放器",
             "author": "凉菜LINKO",
-            "version": "2.0.2-beta.1",
-            "crc32": "ca3f49b0",
+            "version": "2.0.2-beta.6",
+            "crc32": "99396563",
             "github_url": "https://github.com/cuijunhao20000307-web/-ANIMEX-Release"
         },
         {
@@ -729,8 +729,8 @@
             "title": "Switch Frame Tap",
             "description": "USB 串流录屏, 支持1080P 60FPS",
             "author": "TomasUribe",
-            "version": "0.7.27-beta1",
-            "crc32": "98f90a41",
+            "version": "0.7.27-beta2",
+            "crc32": "ad79f6b2",
             "github_url": "https://github.com/TomasUribe/switch-frame-tap"
         },
         {

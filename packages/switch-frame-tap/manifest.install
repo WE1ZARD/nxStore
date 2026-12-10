@@ -1,6 +1,11 @@
 U: Switch Frame Tap.app/Contents/Info.plist
 U: Switch Frame Tap.app/Contents/MacOS/SwitchFrameTap
 U: Switch Frame Tap.app/Contents/MacOS/switch-frame-tap-viewer
+U: Switch Frame Tap.app/Contents/_CodeSignature/CodeDirectory
+U: Switch Frame Tap.app/Contents/_CodeSignature/CodeRequirements
+U: Switch Frame Tap.app/Contents/_CodeSignature/CodeRequirements-1
+U: Switch Frame Tap.app/Contents/_CodeSignature/CodeResources
+U: Switch Frame Tap.app/Contents/_CodeSignature/CodeSignature
 U: clarity.o
 U: licenses/AMD-FidelityFX-FSR1-MIT.txt
 U: licenses/FFmpeg-LGPL-2.1.txt
