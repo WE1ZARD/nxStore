@@ -6,5 +6,9 @@
     "title": "SDK 19",
     "description": "SDK 19 游戏降级补丁",
     "author": "Nintendo",
-    "version": "19.0.1"
+    "version": "19.0.1",
+    "quark_url": "acb2ef5111cc",
+    "custom_dir": "/",
+    "uninstall_dir": "/switch/DBI/dumps/SDK",
+    "notify": "仅支持未实际使用高版本 SDK 功能的游戏"
 }

@@ -6,5 +6,9 @@
     "title": "SDK 18",
     "description": "SDK 18 游戏降级补丁",
     "author": "Nintendo",
-    "version": "18.1.0"
+    "version": "18.1.0",
+    "quark_url": "7ac4a672021a",
+    "custom_dir": "/",
+    "uninstall_dir": "/switch/DBI/dumps/SDK",
+    "notify": "仅支持未实际使用高版本 SDK 功能的游戏"
 }

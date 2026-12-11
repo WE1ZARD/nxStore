@@ -504,16 +504,6 @@
             "github_url": "https://github.com/sthetix/Warmboot-Extractor"
         },
         {
-            "name": "mangadex-reader",
-            "category": "nro",
-            "title": "MangaDex Reader",
-            "description": "漫画阅读器",
-            "author": "gomprime",
-            "version": "1.0.4",
-            "crc32": "963c4b15",
-            "github_url": "https://github.com/gomprime/mangadex-reader"
-        },
-        {
             "name": "DowngradeFixer",
             "category": "sys",
             "subcategory": "payloads",
@@ -712,16 +702,6 @@
             "version": "0.3.4",
             "crc32": "422da61f",
             "github_url": "https://github.com/zdm65477730/CommonProblemResolver"
-        },
-        {
-            "name": "YOMI",
-            "category": "nro",
-            "title": "YOMI",
-            "description": "漫画阅读器",
-            "author": "凉菜LINKO",
-            "version": "0.4.6-beta.3",
-            "crc32": "d03d864f",
-            "github_url": "https://github.com/cuijunhao20000307-web/YOMI-"
         },
         {
             "name": "switch-frame-tap",
