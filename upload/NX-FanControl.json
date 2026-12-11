@@ -4,6 +4,7 @@
     "title": "NX-FanControl",
     "description": "风扇管理插件 (汉化 by WE1ZARD)",
     "author": "Lightos1",
+    "quark_url": "3a5b71e5dff5",
     "github_url": "https://github.com/WE1ZARD/NX-FanControl",
     "notify": "要求重启生效"
 }

@@ -4,6 +4,7 @@
     "title": "ldn_mitm",
     "description": "私服联机插件",
     "author": "miiazertyy",
+    "quark_url": "4f3a417c83a2",
     "version": "1.24.5",
     "notify": "不支持23系统, 要求重启生效, \n查看联机教程\nwww.tomodachilife.cn/?page=game-online"
 }

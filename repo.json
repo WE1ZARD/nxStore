@@ -7,6 +7,7 @@
             "description": "系统环境控制",
             "author": "lightos",
             "version": "1.1.0",
+            "quark_url": "cba06576da2c",
             "crc32": "57c0f934",
             "github_url": "https://github.com/Lightos1/sys-env",
             "notify": "要求重启生效"
@@ -18,6 +19,7 @@
             "description": "私服联机插件",
             "author": "miiazertyy",
             "version": "1.24.5",
+            "quark_url": "4f3a417c83a2",
             "crc32": "03998c06",
             "notify": "不支持23系统, 要求重启生效, \n查看联机教程\nwww.tomodachilife.cn/?page=game-online"
         },
@@ -28,6 +30,7 @@
             "description": "相册工具菜单",
             "author": "ITotalJustice",
             "version": "2.1.1",
+            "quark_url": "6d9c88193498",
             "github_url": "https://github.com/WE1ZARD/sphaira",
             "crc32": "41a78d76"
         },
@@ -38,6 +41,7 @@
             "description": "FPS核心依赖",
             "author": "masagrator",
             "version": "2.1.4",
+            "quark_url": "45e8ffa0f1f2",
             "github_url": "https://github.com/we1zard/SaltyNX",
             "crc32": "1b7ff853",
             "notify": "要求重启生效"
@@ -49,6 +53,7 @@
             "description": "帧数解锁插件",
             "author": "masagrator",
             "version": "3.5.1",
+            "quark_url": "1a70acdeb22e",
             "github_url": "https://github.com/WE1ZARD/FPSLocker",
             "crc32": "a5aef97f"
         },
@@ -59,6 +64,7 @@
             "description": "音量控制插件",
             "author": "averne",
             "version": "1.2.5",
+            "quark_url": "61647847ac4b",
             "github_url": "https://github.com/WE1ZARD/MasterVolume",
             "crc32": "ddbc2bb8"
         },
@@ -69,6 +75,7 @@
             "description": "复古滤镜插件",
             "author": "WE1ZARD",
             "version": "1.2.3",
+            "quark_url": "ee7f691fa075",
             "github_url": "https://github.com/WE1ZARD/ReShade",
             "crc32": "94623b64"
         },
@@ -79,6 +86,7 @@
             "description": "存档自动备份, 支持夸克云存档",
             "author": "WE1ZARD",
             "version": "1.1.2",
+            "quark_url": "c62ba5cf2de4",
             "github_url": "https://github.com/WE1ZARD/autoSAVE",
             "crc32": "05ca0ac3"
         },
@@ -89,6 +97,7 @@
             "description": "按键助手",
             "author": "TOM-BadEN",
             "version": "1.5.8",
+            "quark_url": "527ae413dc6c",
             "crc32": "38a23ce8",
             "github_url": "https://github.com/TOM-BadEN/KeyX"
         },
@@ -99,6 +108,7 @@
             "description": "无损截图工具",
             "author": "J-D-K",
             "version": "2.6.1",
+            "quark_url": "73b8fe2d4a43",
             "crc32": "0439e3f8",
             "notify": "要求重启生效"
         },
@@ -109,6 +119,7 @@
             "description": "底座切换插件",
             "author": "masagrator",
             "version": "2.2.8",
+            "quark_url": "847fac9cd647",
             "github_url": "https://github.com/WE1ZARD/ReverseNX-RT",
             "crc32": "eaaa02de"
         },
@@ -119,6 +130,7 @@
             "description": "系统增强补丁",
             "author": "masagrator",
             "version": "1.9.1",
+            "quark_url": "2210f562e3f8",
             "crc32": "656b4e35"
         },
         {
@@ -128,6 +140,7 @@
             "description": "后台无线传输",
             "author": "ITotalJustice",
             "version": "1.3.0",
+            "quark_url": "38610ba86648",
             "crc32": "d42c5980"
         },
         {
@@ -137,6 +150,7 @@
             "description": "底座带宽增强补丁",
             "author": "masagrator",
             "version": "1.0.2",
+            "quark_url": "972db4652c79",
             "crc32": "38388d6c"
         },
         {
@@ -146,6 +160,7 @@
             "description": "自定义游戏标题, 封面, 版本号",
             "author": "masagrator",
             "version": "1.0.10",
+            "quark_url": "b8c996da52a6",
             "crc32": "8c299f9e",
             "notify": "要求重启生效",
             "github_url": "https://github.com/masagrator/sys-ticon"
@@ -157,6 +172,7 @@
             "description": "小章鱼大气层整合包",
             "author": "WE1ZARD",
             "version": "12.3.0",
+            "quark_url": "328fc988890e",
             "check_init": true,
             "github_url": "https://github.com/WE1ZARD/Magic-Suite",
             "require_reboot": true,
@@ -199,6 +215,7 @@
             "description": "硬破芯片工具箱",
             "author": "DefenderOfHyrule",
             "version": "1.0.3",
+            "quark_url": "555a36fdb5e2",
             "subcategory": "payloads",
             "subcategory_cn": "负载工具",
             "github_url": "https://github.com/DefenderOfHyrule/modchip-toolbox",
@@ -211,6 +228,7 @@
             "description": "硬破芯片升级固件",
             "author": "rehius",
             "version": "2.80",
+            "quark_url": "13480562fe7f",
             "subcategory": "payloads",
             "subcategory_cn": "负载工具",
             "crc32": "4b409e6d"
@@ -222,6 +240,7 @@
             "description": "存档管理, 支持上传夸克",
             "author": "JDK, WE1ZARD",
             "version": "2026.09.11",
+            "quark_url": "6ddfec2ee94e",
             "github_url": "https://github.com/WE1ZARD/JKSV",
             "crc32": "f533135d"
         },
@@ -232,6 +251,7 @@
             "description": "PS4 & 5 串流工具",
             "author": "xlanor",
             "version": "1.0.8",
+            "quark_url": "c7d23162a993",
             "github_url": "https://github.com/xlanor/akira",
             "crc32": "046ba040"
         },
@@ -242,18 +262,9 @@
             "description": "录屏增强补丁",
             "author": "exelix11",
             "version": "fw-23.0.1",
+            "quark_url": "50e8d6f7503d",
             "github_url": "https://github.com/exelix11/dvr-patches",
             "crc32": "99936479"
-        },
-        {
-            "name": "nextendo",
-            "category": "nro",
-            "title": "Prelude",
-            "description": "私服全球联机",
-            "author": "NextendoNetwork",
-            "version": "5.0.2",
-            "github_url": "https://git.nextendo.network/NextendoNetwork/Prelude-Nextendo",
-            "crc32": "d5e90816"
         },
         {
             "name": "Lockpick_RCM",
@@ -264,6 +275,7 @@
             "description": "密钥提取工具",
             "author": "WE1ZARD",
             "version": "2.0.1.0",
+            "quark_url": "b85355a0e94b",
             "github_url": "https://github.com/WE1ZARD/Lockpick_RCM",
             "crc32": "38b14c04"
         },
@@ -274,6 +286,7 @@
             "description": "金手指制作工具",
             "author": "tomvita",
             "version": "beta129.06",
+            "quark_url": "4a5b747c5df3",
             "github_url": "https://github.com/tomvita/Breeze-Beta",
             "crc32": "0c2217de"
         },
@@ -283,9 +296,10 @@
             "title": "MissionControl",
             "description": "第三方蓝牙手柄支持",
             "author": "ndeadly",
-            "version": "0.16.1",
+            "version": "0.16.2",
+            "quark_url": "14625112ea99",
             "github_url": "https://github.com/ndeadly/MissionControl",
-            "crc32": "2afe7262",
+            "crc32": "a016e03e",
             "notify": "要求重启生效, \n手柄重置后, 再蓝牙匹配"
         },
         {
@@ -295,6 +309,7 @@
             "description": "虚拟手办插件",
             "author": "XorTroll",
             "version": "1.1.3",
+            "quark_url": "f180d3aa5d25",
             "crc32": "a5029de6",
             "subcategory": "emuiibo",
             "subcategory_cn": "虚拟手办"
@@ -308,6 +323,7 @@
             "description": "万能安装工具中文版",
             "author": "时鹏亮",
             "version": "898",
+            "quark_url": "0eea899a9232",
             "crc32": "761388c2"
         },
         {
@@ -319,7 +335,10 @@
             "description": "SDK 18 游戏降级补丁",
             "author": "Nintendo",
             "version": "18.1.0",
-            "crc32": "2c4e3c03"
+            "quark_url": "3f6e89e12258",
+            "custom_dir": "/",
+            "uninstall_dir": "/switch/DBI/dumps/SDK",
+            "notify": "仅支持未实际使用高版本 SDK 功能的游戏"
         },
         {
             "name": "SDK19",
@@ -330,7 +349,10 @@
             "description": "SDK 19 游戏降级补丁",
             "author": "Nintendo",
             "version": "19.0.1",
-            "crc32": "2939b9f2"
+            "quark_url": "b1bf701b6c02",
+            "custom_dir": "/",
+            "uninstall_dir": "/switch/DBI/dumps/SDK",
+            "notify": "仅支持未实际使用高版本 SDK 功能的游戏"
         },
         {
             "name": "Fizeau",
@@ -339,6 +361,7 @@
             "description": "色彩调节工具 - 汉化版",
             "author": "WE1ZARD",
             "version": "2.8.2+r7+cn",
+            "quark_url": "f9343653a045",
             "github_url": "https://github.com/WE1ZARD/Fizeau",
             "crc32": "e5366fd9",
             "notify": "要求重启生效"
@@ -350,6 +373,7 @@
             "description": "视频播放器",
             "author": "dragonflylee",
             "version": "0.9.3",
+            "quark_url": "25054351f6b6",
             "github_url": "https://github.com/dragonflylee/switchfin/releases/download/0.9.3/Switchfin.nro",
             "crc32": "57337857"
         },
@@ -360,6 +384,7 @@
             "description": "支持第三方有线手柄",
             "author": "o0Zz",
             "version": "2.1.3",
+            "quark_url": "71e0b8d5aaf3",
             "github_url": "https://github.com/o0Zz/sys-con",
             "crc32": "76053cfe",
             "notify": "要求重启生效"
@@ -371,6 +396,7 @@
             "description": "HOC 超频助手",
             "author": "WE1ZARD",
             "version": "12.3.7261",
+            "quark_url": "3b4b63676d26",
             "github_url": "https://github.com/WE1ZARD/Aurora",
             "crc32": "32d30e3d"
         },
@@ -383,6 +409,7 @@
             "description": "游戏作弊 - 本地版",
             "author": "proferabg",
             "version": "1.3.0",
+            "quark_url": "fa76e8d5d720",
             "github_url": "https://github.com/WE1ZARD/EdiZon-Overlay",
             "crc32": "f7cb4fbd"
         },
@@ -395,6 +422,7 @@
             "description": "游戏作弊 - 在线下载版",
             "author": "星落尘降",
             "version": "2.3.1",
+            "quark_url": "aeb7a317136e",
             "crc32": "b716303e"
         },
         {
@@ -404,6 +432,7 @@
             "description": "设置助手",
             "author": "WE1ZARD",
             "version": "3.6.1",
+            "quark_url": "74be93c20848",
             "crc32": "d16c4037",
             "github_url": "https://github.com/WE1ZARD/Settings"
         },
@@ -414,6 +443,7 @@
             "description": "状态监控插件",
             "author": "masagrator",
             "version": "1.7.7",
+            "quark_url": "c39934e7f6bf",
             "github_url": "https://github.com/WE1ZARD/Status-Monitor-Overlay",
             "crc32": "b083194e"
         },
@@ -424,6 +454,7 @@
             "description": "电量校准工具",
             "author": "CTCaer",
             "version": "1.5.1",
+            "quark_url": "4a8a0784eb1c",
             "github_url": "https://github.com/CTCaer/battery_desync_fix_nx",
             "crc32": "4ff9b772"
         },
@@ -434,6 +465,7 @@
             "description": "魔盒助手",
             "author": "WE1ZARD",
             "version": "2.6.1",
+            "quark_url": "89dbf07ab371",
             "github_url": "https://github.com/WE1ZARD/WIZBOX",
             "crc32": "e942ae09"
         },
@@ -444,6 +476,7 @@
             "description": "特斯拉菜单增强版",
             "author": "WE1ZARD",
             "version": "4.1.4",
+            "quark_url": "a0a30ba2e56f",
             "crc32": "de432b0c",
             "github_url": "https://github.com/WE1ZARD/arcane"
         },
@@ -454,6 +487,7 @@
             "description": "超频管理插件",
             "author": "WE1ZARD",
             "version": "3.5.1",
+            "quark_url": "008664d6fc3f",
             "crc32": "b331f8d7",
             "github_url": "https://github.com/WE1ZARD/sys-clk"
         },
@@ -464,6 +498,7 @@
             "description": "风扇管理插件 (汉化 by WE1ZARD)",
             "author": "Lightos1",
             "version": "1.1.2",
+            "quark_url": "3a5b71e5dff5",
             "crc32": "93167b43",
             "github_url": "https://github.com/WE1ZARD/NX-FanControl",
             "notify": "要求重启生效"
@@ -488,6 +523,7 @@
             "description": "后台音乐",
             "author": "ppkantorski",
             "version": "2.1.0+r5",
+            "quark_url": "f71ee36f6169",
             "crc32": "29531e3a",
             "github_url": "https://github.com/we1zard/sys-tune"
         },
@@ -500,6 +536,7 @@
             "description": "熔断补丁提取工具",
             "author": "sthetix",
             "version": "1.1.0",
+            "quark_url": "1a60d5582a2f",
             "crc32": "5a58a9af",
             "github_url": "https://github.com/sthetix/Warmboot-Extractor"
         },
@@ -512,6 +549,7 @@
             "description": "降级修复工具",
             "author": "sthetix",
             "version": "1.0.1",
+            "quark_url": "d21f9f2f5ac3",
             "crc32": "ef77604d",
             "github_url": "https://github.com/sthetix/DowngradeFixer"
         },
@@ -524,6 +562,7 @@
             "description": "系统引导图标 - 图形",
             "author": "WE1ZARD",
             "version": "1.0.0",
+            "quark_url": "156d58d77eda",
             "crc32": "cc0b62ae"
         },
         {
@@ -535,6 +574,7 @@
             "description": "系统引导图标 - 文字",
             "author": "WE1ZARD",
             "version": "1.0.0",
+            "quark_url": "c5dd7debf75e",
             "crc32": "d8c34374"
         },
         {
@@ -544,6 +584,7 @@
             "description": "多核心模拟器前端",
             "author": "beiklive",
             "version": "0.3.15",
+            "quark_url": "0dfbc3f5c711",
             "crc32": "76710da2",
             "github_url": "https://github.com/beiklive/GBAStation"
         },
@@ -554,6 +595,7 @@
             "description": "在线 IPTV",
             "author": "Ode1l",
             "version": "continuous",
+            "quark_url": "23a730d2b502",
             "crc32": "a94b480f",
             "github_url": "https://github.com/Ode1l/NX-Cast"
         },
@@ -564,6 +606,7 @@
             "description": "旷野和王泪存档修改器",
             "author": "手机仔",
             "version": "1.0.2",
+            "quark_url": "48f9ea32e94c",
             "crc32": "9cf4a3cb",
             "app_url": "https://download.nswiki.cn/gayking/store/zips/BT_save_editor.zip"
         },
@@ -574,6 +617,7 @@
             "description": "空洞骑士&丝之歌存档分析工具",
             "author": "咚咚咚東山",
             "version": "1.0.0",
+            "quark_url": "3581ea29ba42",
             "crc32": "b4340a2b",
             "app_url": "https://download.nswiki.cn/gayking/store/zips/HKSaveAnalysis.zip"
         },
@@ -595,6 +639,7 @@
             "description": "在线主题下载安装工具 (汉化版)",
             "author": "suchmememanyskill",
             "version": "3.0.2",
+            "quark_url": "54fdef2dfcca",
             "crc32": "d9ec282e",
             "app_url": "https://download.nswiki.cn/gayking/store/zips/ThemezerNX.zip"
         },
@@ -605,6 +650,7 @@
             "description": "朋友生活修改工具",
             "author": "miiazertyy",
             "version": "1.3.10",
+            "quark_url": "9054242bc0fa",
             "crc32": "7eba321c",
             "app_url": "https://download.nswiki.cn/gayking/store/zips/TomoToolNX.zip"
         },
@@ -615,6 +661,7 @@
             "description": "王国之泪未探索清单",
             "author": "lud99",
             "version": "1.0.4",
+            "quark_url": "68a81235e067",
             "crc32": "b567c225",
             "app_url": "https://download.nswiki.cn/gayking/store/zips/TotKUnexplored.zip"
         },
@@ -625,6 +672,7 @@
             "description": "屏幕录屏",
             "author": "Hahappify",
             "version": "1.0.0",
+            "quark_url": "b00778225bfe",
             "crc32": "afedd9a3",
             "app_url": "https://download.nswiki.cn/gayking/store/zips/ovl-record.zip"
         },
@@ -635,6 +683,7 @@
             "description": "第三方B站客户端",
             "author": "xfangfang",
             "version": "1.6.1",
+            "quark_url": "98c0b669362c",
             "crc32": "1d3e6232"
         },
         {
@@ -644,6 +693,7 @@
             "description": "多源在线动漫影视播放器",
             "author": "凉菜LINKO",
             "version": "2.0.6",
+            "quark_url": "9bd2508b1cd7",
             "crc32": "4920d406",
             "github_url": "https://github.com/cuijunhao20000307-web/-ANIMEX-Release"
         },
@@ -654,6 +704,7 @@
             "description": "皎月连串流工具",
             "author": "XITRIX",
             "version": "1.5.0",
+            "quark_url": "4ce9051d63f3",
             "crc32": "48606cfd",
             "app_url": "https://download.nswiki.cn/gayking/store/zips/Moonlight-Switch.zip"
         },
@@ -664,6 +715,7 @@
             "description": "全局音效均衡器",
             "author": "souldbminerr",
             "version": "1.0.0",
+            "quark_url": "00a35686c83b",
             "crc32": "c402b450",
             "github_url": "https://github.com/souldbminerr/the-great-equalizer"
         },
@@ -688,6 +740,7 @@
             "description": "PSV 模拟器",
             "author": "NaGaa95",
             "version": "1.5.1",
+            "quark_url": "4076b5b79dfe",
             "crc32": "7cfd375e",
             "github_url": "https://github.com/NaGaa95/Vita3K-nx"
         },
@@ -700,6 +753,7 @@
             "description": "MAC 系统垃圾清理",
             "author": "zdm65477730",
             "version": "0.3.4",
+            "quark_url": "39faaf76f0b5",
             "crc32": "422da61f",
             "github_url": "https://github.com/zdm65477730/CommonProblemResolver"
         },
@@ -710,6 +764,7 @@
             "description": "USB 串流录屏, 支持1080P 60FPS",
             "author": "TomasUribe",
             "version": "0.7.27-beta3",
+            "quark_url": "1c721ff06351",
             "crc32": "0a13b2cc",
             "github_url": "https://github.com/TomasUribe/switch-frame-tap"
         },
@@ -720,6 +775,7 @@
             "description": "多源+网盘影视",
             "author": "Zender",
             "version": "1.0.42",
+            "quark_url": "d9e825656ad8",
             "crc32": "fdf41118",
             "github_url": "https://github.com/lGuann/SwitchTVBox"
         },
@@ -730,6 +786,7 @@
             "description": "Steam 串流工具",
             "author": "kxn",
             "version": "0.7.3",
+            "quark_url": "2f7f888a59d5",
             "crc32": "eaa99e27",
             "github_url": "https://github.com/kxn/nsteamlink"
         },
@@ -740,6 +797,7 @@
             "description": "游戏模组管理器",
             "author": "TOM",
             "version": "4.4.3",
+            "quark_url": "82a442b0b098",
             "crc32": "5d50e94b"
         },
         {
@@ -749,6 +807,7 @@
             "description": "首款多源后台播放器，可自行添加音源",
             "author": "Zender",
             "version": "2.13",
+            "quark_url": "826e2a71d96c",
             "crc32": "d04f775b",
             "github_url": "https://github.com/lGuann/Loopy",
             "notify": "歌单列表需额外安装补丁否则为空，请自行前往开发者Q群获取"
@@ -760,6 +819,7 @@
             "description": "第三方蓝牙手柄增强补丁",
             "author": "ndeadly",
             "version": "23.5.0",
+            "quark_url": "84481c40c6f5",
             "crc32": "a0140e47",
             "github_url": "https://github.com/ndeadly/mc_exefs_patches",
             "notify": "要求重启生效, \n手柄重置后, 再蓝牙匹配"
@@ -771,6 +831,7 @@
             "description": "第三方红果短剧",
             "author": "雨天rain",
             "version": "2.4.304",
+            "quark_url": "5d28e1334c4d",
             "crc32": "efb0a9f4",
             "github_url": "https://github.com/zys123444444-dotcom/zys123444444-dotcom.github.io"
         },
@@ -781,6 +842,7 @@
             "description": "第三方番茄小说",
             "author": "雨天rain",
             "version": "2.9.805",
+            "quark_url": "3cc606d6c6d4",
             "crc32": "ba629eb6",
             "github_url": "https://github.com/zys123444444-dotcom/zys123444444-dotcom.github.io"
         },
@@ -805,9 +867,32 @@
             "description": "找存档,直接爽",
             "author": "Zender",
             "crc32": "2aceb28b",
+            "quark_url": "53b2393f2270",
             "github_url": "https://github.com/lGuann/savehere",
             "notify": "注册绑定账号需要扫码加入qq群,发送验证信息",
             "version": "1.0"
+        },
+        {
+            "name": "KomaNX",
+            "category": "nro",
+            "title": "KomaNX",
+            "description": "为 Nintendo Switch 打造的本地与在线漫画阅读器",
+            "author": "阿斗",
+            "crc32": "feef2067",
+            "quark_url": "74561302c237",
+            "github_url": "https://github.com/adou71007-stack/KomaNX",
+            "version": "2.0.0"
+        },
+        {
+            "name": "KomaNX-lib",
+            "category": "nro",
+            "title": "KomaNX-lib",
+            "description": "Koma可用源, 都需要魔法",
+            "author": "来自网络搜刮",
+            "version": "1.0.0",
+            "quark_url": "de2b8c8c6497",
+            "custom_dir": "/switch/KomaNX/sources",
+            "uninstall_dir": "/switch/KomaNX/sources"
         }
     ]
 }

@@ -4,6 +4,7 @@
     "title": "sys-ticon",
     "description": "自定义游戏标题, 封面, 版本号",
     "author": "masagrator",
+    "quark_url": "b8c996da52a6",
     "github_url": "https://github.com/masagrator/sys-ticon",
     "notify": "要求重启生效"
 }

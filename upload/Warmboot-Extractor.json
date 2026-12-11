@@ -6,5 +6,6 @@
     "title": "Warmboot Extractor",
     "description": "熔断补丁提取工具",
     "author": "sthetix",
+    "quark_url": "1a60d5582a2f",
     "github_url": "https://github.com/sthetix/Warmboot-Extractor"
 }

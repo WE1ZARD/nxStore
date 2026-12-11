@@ -95,3 +95,9 @@ jobs:
         env:
           GH_TOKEN: ${{ secrets.DISPATCH_TOKEN }}
         run: gh workflow run deploy.yml -R WE1ZARD/we1zard.github.io
+
+      - name: Trigger Quark sync
+        if: steps.commit.outputs.changed == 'true' && env.DISPATCH_TOKEN != ''
+        env:
+          GH_TOKEN: ${{ secrets.DISPATCH_TOKEN }}
+        run: gh api repos/WE1ZARD/nxStore-quark/dispatches -f event_type=nxstore-updated

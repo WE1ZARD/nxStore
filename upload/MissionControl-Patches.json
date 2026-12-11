@@ -4,6 +4,7 @@
     "title": "MissionControl-Patches",
     "description": "第三方蓝牙手柄增强补丁",
     "author": "ndeadly",
+    "quark_url": "84481c40c6f5",
     "github_url": "https://github.com/ndeadly/mc_exefs_patches",
     "github_asset": "mc-exefs-*-all_patches.zip",
     "notify": "要求重启生效, \n手柄重置后, 再蓝牙匹配"

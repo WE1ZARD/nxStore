@@ -843,7 +843,12 @@ def update_release_changelog(root: str, name: str, notes, dry_run: bool) -> bool
 
 
 def check_repo_payloads(root: str, repo) -> bool:
-    """校验发布目录: Quark 条目允许无归档;其余条目必须有 ZIP 与 CRC32。"""
+    """校验发布目录.
+
+    纯 Quark 条目 (无本地归档) 允许省略 ZIP/CRC32, 但必须有 custom_dir/
+    uninstall_dir; quark_url 与本地归档共存时按镜像处理, 归档仍须通过
+    CRC32 与 manifest 校验, 不要求 custom_dir (客户端按归档内路径解压)。
+    """
     errors = []
     for e in repo.get("packages", []):
         name = e.get("name")
@@ -854,11 +859,11 @@ def check_repo_payloads(root: str, repo) -> bool:
         # 或换了容器 (单文件 nro vs zip) 就必然校验失败。
         if "direct_url" in e:
             errors.append("%s: repo.json 不应包含 direct_url (客户端将绕过归档导致 crc32 校验失败)" % name)
-        if not is_empty(e.get("quark_url")):
-            if is_empty(e.get("custom_dir")) or is_empty(e.get("uninstall_dir")):
-                errors.append("%s: quark 外部托管缺少 custom_dir/uninstall_dir" % name)
-            continue
         zip_path = os.path.join(root, "zips", name + ".zip")
+        if not is_empty(e.get("quark_url")) and not os.path.isfile(zip_path):
+            if is_empty(e.get("custom_dir")) or is_empty(e.get("uninstall_dir")):
+                errors.append("%s: 纯 quark 托管缺少 custom_dir/uninstall_dir" % name)
+            continue
         if not os.path.isfile(zip_path):
             errors.append("%s: nxStore 托管条目缺少 zips/%s.zip" % (name, name))
             continue
@@ -1688,7 +1693,9 @@ def process_upload(root: str, dry_run: bool):
             if is_empty(data[k]):
                 del data[k]
                 changed = True
-        if is_gh and "version" in data:
+        # 只有真正从 release 取到版本时才丢弃 upload json 的 version; 本地安装包
+        # 优先或 release 查询失败时, 保留声明的版本, 否则条目会丢失版本号.
+        if is_gh and "version" in data and gh_version is not None:
             print("github %s: 移除 upload json 中的 version (版本以 release 为准)" % name)
             del data["version"]
             changed = True

@@ -4,6 +4,7 @@
     "title": "sys-env",
     "description": "系统环境控制",
     "author": "lightos",
+    "quark_url": "cba06576da2c",
     "github_url": "https://github.com/Lightos1/sys-env",
     "notify": "要求重启生效"
 }

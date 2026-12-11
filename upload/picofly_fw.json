@@ -6,5 +6,6 @@
     "title": "Picofly Firmware",
     "description": "硬破芯片升级固件",
     "author": "rehius",
+    "quark_url": "13480562fe7f",
     "version": "2.80"
 }

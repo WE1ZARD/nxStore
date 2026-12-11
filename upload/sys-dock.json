@@ -4,5 +4,6 @@
     "title": "sys-dock",
     "description": "底座带宽增强补丁",
     "author": "masagrator",
+    "quark_url": "972db4652c79",
     "version": "1.0.2"
 }

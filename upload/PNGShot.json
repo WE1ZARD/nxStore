@@ -4,6 +4,7 @@
     "title": "PNGShot",
     "description": "无损截图工具",
     "author": "J-D-K",
+    "quark_url": "73b8fe2d4a43",
     "version": "2.6.1",
     "notify": "要求重启生效"
 }

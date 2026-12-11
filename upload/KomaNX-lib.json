@@ -2,8 +2,10 @@
     "category": "nro",
     "name": "KomaNX-lib",
     "title": "KomaNX-lib",
-    "description": "Koma可用源",
+    "description": "Koma可用源, 都需要魔法",
     "author": "来自网络搜刮",
     "version": "1.0.0",
     "quark_url": "de2b8c8c6497",
+    "custom_dir": "/switch/KomaNX/sources",
+    "uninstall_dir": "/switch/KomaNX/sources"
 }

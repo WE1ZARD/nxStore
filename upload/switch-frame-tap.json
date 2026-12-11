@@ -4,5 +4,6 @@
     "title": "Switch Frame Tap",
     "description": "USB 串流录屏, 支持1080P 60FPS",
     "author": "TomasUribe",
+    "quark_url": "1c721ff06351",
     "github_url": "https://github.com/TomasUribe/switch-frame-tap"
 }

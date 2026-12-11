@@ -71,8 +71,14 @@
 - 命名: 
 	- {name}.json.template -> {name}.json
 	- 比如 `wiz.json, wiz.zip, wiz.jpg`
+- `quark_url`:
+	- 夸克分享 id。仓库内同时有 `zips/{name}.zip` 时视为**镜像**: 网站与
+	  WIZBOX 优先从夸克下载, 本地归档继续用于 CRC32/manifest 校验和兜底,
+	  不要求 `custom_dir` / `uninstall_dir`
+	- 仓库内没有本地归档时才是纯夸克托管, 此时必须填写 `custom_dir` /
+	  `uninstall_dir`, 否则跳过不发布
 - `custom_dir`, `uninstall_dir`: 
-	- quark 外部托管 (quark_url) 时必填, 否则跳过不发布
+	- 仅纯 quark 托管 (无本地 ZIP) 时必填
 - `github_url`: 
 	- 填写 release 地址 (`https://github.com/{owner}/{repo}/releases`, 比如: `https://github.com/WE1ZARD/Magic-Suite/releases`) 
 	- 也支持 Gitea/Forgejo 实例的仓库页或 release 地址 (如 `https://git.nextendo.network/NextendoNetwork/Prelude-Nextendo/releases`)
@@ -96,7 +102,7 @@
 	- 上传 ZIP、单文件自动打包和 release 拉取条目都必须生成 CRC32
 	- 托管包以 release tag + 资产 id 判断缓存 (GitHub / Gitea / Forgejo 均适用)；生成器私有状态保存在 `.github/github-asset-cache.json`，不进入客户端 `repo.json` / `packages/*/info.json`
 	- 已发布版本仍应避免覆盖同 tag 资产；需要重发时优先提升版本号
-	- 只有 `quark_url` 因仓库不持有实际归档而不生成 CRC32
+	- 只有纯 `quark_url` 托管 (仓库无本地归档) 不生成 CRC32; 夸克镜像仍按本地 ZIP 生成
 - zip 条目名:
 	- 入库时自动归一化为相对路径 (去前导 `/`, 反斜杠转正斜杠), 与 `packages/{name}/manifest.install` 同一坐标系
 	- 客户端按 manifest 路径逐字匹配 zip 条目名; 第三方归档的 `/switch/...` 绝对路径写法不归一化会整包安装失败

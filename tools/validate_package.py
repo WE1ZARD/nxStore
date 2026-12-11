@@ -9,7 +9,7 @@
 硬错误(exit 1): JSON 无法解析 / name 仅英文数字._- 且 name、title 缺失即拦 /
   author、description 缺失 / category、subcategory 仅英文白名单 /
   subcategory_cn 须中文 / 字段类型错误(version 允许纯数字) /
-  quark 托管缺 custom_dir+uninstall_dir / github_url、direct_url、version_url 非法。
+  纯 quark 托管缺 custom_dir+uninstall_dir / github_url、direct_url、version_url 非法。
 软警告(仅提示): version 缺失(github_url/app_url/version_url 托管可省) / subcategory 不配对 /
   未知字段 / 无安装来源 / 空选填字段。
 
@@ -51,8 +51,13 @@ OPTIONAL_STR = (
 RAW_EXTS = (".zip", ".nro", ".ovl", ".bin")
 
 
-def validate(name_key, data, path, errors, warns):
-    """对单个条目做检查, 追加到 errors/warns."""
+def validate(name_key, data, path, errors, warns, has_local=False):
+    """对单个条目做检查, 追加到 errors/warns.
+
+    has_local: 仓库内是否已有该包的 zip/nro/ovl。quark_url 与本地归档同时
+    存在时视为「夸克镜像」, 不要求 custom_dir/uninstall_dir (客户端仍按
+    归档内的完整路径解压); 只有纯 quark 托管才必须给出目标目录。
+    """
     if not isinstance(data, dict):
         errors.append(f"{path}: json 顶层必须是对象(当前 {type(data).__name__})")
         return
@@ -125,8 +130,9 @@ def validate(name_key, data, path, errors, warns):
     if isinstance(qk, str) and qk.strip() and (" " in qk or "\t" in qk):
         errors.append(f"{path}: quark_url 含空白, 请填分享码或完整链接")
 
-    if data.get("quark_url") and not (data.get("custom_dir") and data.get("uninstall_dir")):
-        errors.append(f"{path}: quark_url 托管时必须同时提供 custom_dir 和 uninstall_dir")
+    if (data.get("quark_url") and not has_local
+            and not (data.get("custom_dir") and data.get("uninstall_dir"))):
+        errors.append(f"{path}: 纯 quark 托管时必须同时提供 custom_dir 和 uninstall_dir")
 
     if bool(data.get("subcategory")) != bool(data.get("subcategory_cn")):
         warns.append(f"{path}: subcategory 与 subcategory_cn 应成对填写")
@@ -169,13 +175,14 @@ def main() -> int:
             errors.append(f"{os.path.relpath(f, root)}: 读取失败({e})")
             continue
         name_key = os.path.splitext(os.path.basename(f))[0]
-        validate(name_key, data, os.path.relpath(f, root), errors, warns)
-        # 安装来源缺失只降级为警告: gen_manifest 会安全跳过这类条目,
-        # 不会写入 repo.json、不影响应用端; 但提交者应该看到提示
+        # 仓库内是否已有本地归档: quark_url 与本地归档共存时按镜像处理。
         has_local = any(
             os.path.isfile(os.path.join(root, sub, name_key + ext))
             for sub in ("upload", "zips")
             for ext in RAW_EXTS)
+        validate(name_key, data, os.path.relpath(f, root), errors, warns, has_local)
+        # 安装来源缺失只降级为警告: gen_manifest 会安全跳过这类条目,
+        # 不会写入 repo.json、不影响应用端; 但提交者应该看到提示
         if not has_local and not (data.get("quark_url") or data.get("github_url")
                                   or data.get("app_url") or data.get("direct_url")):
             warns.append(f"{os.path.relpath(f, root)}: 无安装来源(需 {name_key}.zip/nro/ovl 文件, "

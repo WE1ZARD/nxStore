@@ -4,6 +4,7 @@
     "title": "sys-con",
     "description": "支持第三方有线手柄",
     "author": "o0Zz",
+    "quark_url": "71e0b8d5aaf3",
     "github_url": "https://github.com/o0Zz/sys-con",
     "notify": "要求重启生效"
 }

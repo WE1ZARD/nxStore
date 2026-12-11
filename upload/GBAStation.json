@@ -4,5 +4,6 @@
     "title": "GBAStation",
     "description": "多核心模拟器前端",
     "author": "beiklive",
+    "quark_url": "0dfbc3f5c711",
     "github_url": "https://github.com/beiklive/GBAStation"
 }
