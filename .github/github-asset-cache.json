@@ -5,8 +5,8 @@
             "asset_id": 775522471
         },
         "ANIMEX": {
-            "version": "2.0.2-beta.9",
-            "asset_id": 858422604
+            "version": "2.0.4",
+            "asset_id": 863155304
         },
         "Aurora": {
             "version": "12.2.7261",
@@ -133,8 +133,8 @@
             "asset_id": 659311843
         },
         "akira": {
-            "version": "1.0.7",
-            "asset_id": 847748192
+            "version": "1.0.8",
+            "asset_id": 862617250
         },
         "arcane": {
             "version": "4.1.4",
@@ -185,8 +185,8 @@
             "asset_id": 672209159
         },
         "switch-frame-tap": {
-            "version": "0.7.27-beta2",
-            "asset_id": 856708193
+            "version": "0.7.27-beta3",
+            "asset_id": 861542747
         },
         "sys-clk": {
             "version": "3.5.1",

@@ -231,9 +231,9 @@
             "title": "akira",
             "description": "PS4 & 5 串流工具",
             "author": "xlanor",
-            "version": "1.0.7",
+            "version": "1.0.8",
             "github_url": "https://github.com/xlanor/akira",
-            "crc32": "d8605003"
+            "crc32": "046ba040"
         },
         {
             "name": "dvr-patches",
@@ -653,8 +653,8 @@
             "title": "ANIMEX",
             "description": "多源在线动漫影视播放器",
             "author": "凉菜LINKO",
-            "version": "2.0.2-beta.9",
-            "crc32": "bc66ca49",
+            "version": "2.0.4",
+            "crc32": "c6df0561",
             "github_url": "https://github.com/cuijunhao20000307-web/-ANIMEX-Release"
         },
         {
@@ -729,8 +729,8 @@
             "title": "Switch Frame Tap",
             "description": "USB 串流录屏, 支持1080P 60FPS",
             "author": "TomasUribe",
-            "version": "0.7.27-beta2",
-            "crc32": "ad79f6b2",
+            "version": "0.7.27-beta3",
+            "crc32": "0a13b2cc",
             "github_url": "https://github.com/TomasUribe/switch-frame-tap"
         },
         {
