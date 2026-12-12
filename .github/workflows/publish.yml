@@ -5,14 +5,21 @@ name: Publish store (gen_manifest)
 #      - 自动拉取 github_url 托管包的最新 release；私有缓存中的 tag + asset id 都未变化才复用归档
 #      - changelog: true 的包把 release 更新内容同步到 packages/{name}/changelog.md
 #      - 处理 upload/ 里的 zip/json/图标 -> zips/ packages/ repo.json
-#   2. 产物有变化时提交回 master([skip ci] 防循环)
-#   3. 站点与 VPS 商店由 VPS 定时拉取本仓库自动更新, 不再需要部署 dispatch
+#   2. 从私有工具仓库检出 nxstore-quark，把 zips 同步到夸克网盘、创建/复用永久分享，
+#      并把 share_id 回写到 repo.json 与 upload/*.json；工具源码不进本公开仓库。
+#      夸克步骤独立于生成步骤，只有私有工具代码能读到 QUARK_COOKIE。
+#   3. 产物有变化时提交回 master([skip ci] 防循环)
+#   4. 站点与 VPS 商店由 VPS 定时拉取本仓库自动更新, 不再需要部署 dispatch
 #
 # 触发:
 #   - push master   : upload/ 之类的 PR 合并后立即处理
 #   - schedule    : 每 30 分钟拉取 github_url 最新版本 (上游一天可发多次,
 #                   每日一次会让商店落后半天以上; 无变化时生成器只做 API 查询)
 #   - workflow_dispatch : 手动
+#
+# Secrets:
+#   - QUARK_COOKIE          : 夸克 cookie 原文（只在 Quark 步骤注入）
+#   - NXSTORE_QUARK_TOKEN   : 只读私有工具仓库的 fine-grained PAT
 
 on:
   push:
@@ -33,13 +40,28 @@ jobs:
     runs-on: ubuntu-latest
     if: github.ref == 'refs/heads/master'
     timeout-minutes: 30
-    env:
-      DISPATCH_TOKEN: ${{ secrets.DISPATCH_TOKEN }}
     steps:
       - name: Checkout
         uses: actions/checkout@v4
         with:
           persist-credentials: true
+
+      - name: Checkout Quark tool (private)
+        id: quark_tool
+        continue-on-error: true
+        uses: actions/checkout@v4
+        with:
+          repository: WE1ZARD/nxStore-quark
+          ref: master
+          token: ${{ secrets.NXSTORE_QUARK_TOKEN }}
+          path: .quark-tool
+          persist-credentials: false
+
+      - name: Keep private tool out of the store commit
+        run: |
+          if ! grep -qxF '.quark-tool/' .git/info/exclude 2>/dev/null; then
+            printf '%s\n' '.quark-tool/' >> .git/info/exclude
+          fi
 
       - name: Set up Python
         uses: actions/setup-python@v5
@@ -47,8 +69,13 @@ jobs:
           python-version: '3.12'
 
       - name: Install deps
-        run: pip install "pillow>=11.3"
+        run: pip install "pillow>=11.3" "requests>=2.31" pytest
 
+      - name: Test Quark tooling
+        if: steps.quark_tool.outcome == 'success'
+        run: PYTHONPATH=.quark-tool/src python3 -m pytest -q .quark-tool/tests
+
+      # 该步骤不注入 QUARK_COOKIE：公开仓库的生成器代码读不到夸克凭据。
       - name: Regenerate and publish artifacts
         id: commit
         env:
@@ -77,6 +104,10 @@ jobs:
             fi
 
             git add -A
+            if git diff --cached --name-only | grep -q '^\.quark-tool/'; then
+              echo "::error::private Quark tool staged; refusing to commit"
+              exit 1
+            fi
             git commit -m "publish(store): regenerate artifacts [skip ci]"
             if git push origin "HEAD:$BRANCH"; then
               echo "changed=true" >> "$GITHUB_OUTPUT"
@@ -91,12 +122,63 @@ jobs:
           echo "::error::Failed to publish after 3 attempts because $BRANCH kept advancing"
           exit 1
 
-      - name: Trigger Quark sync
-        if: steps.commit.outputs.changed == 'true' && env.DISPATCH_TOKEN != ''
+      # 只有这一步骤注入 QUARK_COOKIE；步骤内只执行私有工具与 git 命令。
+      - name: Sync Quark links
+        id: quark
         env:
-          GH_TOKEN: ${{ secrets.DISPATCH_TOKEN }}
-        # 夸克镜像是旁路同步，token 失效或仓库不可见时不应把主发布流程标红。
+          QUARK_COOKIE: ${{ secrets.QUARK_COOKIE }}
+          BRANCH: master
         run: |
-          if ! gh api repos/WE1ZARD/nxStore-quark/dispatches -f event_type=nxstore-updated; then
-            echo "::warning::Quark sync dispatch failed; check DISPATCH_TOKEN access to WE1ZARD/nxStore-quark"
+          if [[ ! -d "$PWD/.quark-tool/src/nxstore_quark" ]]; then
+            echo "::warning::Quark tool unavailable; skipping Quark sync"
+            exit 0
           fi
+          if [[ -z "${QUARK_COOKIE:-}" ]]; then
+            echo "::warning::QUARK_COOKIE not set; skipping Quark sync"
+            exit 0
+          fi
+
+          echo "::add-mask::$QUARK_COOKIE"
+          printf '%s' "$QUARK_COOKIE" > "$RUNNER_TEMP/quark_cookies.txt"
+          chmod 600 "$RUNNER_TEMP/quark_cookies.txt"
+
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+
+          for attempt in 1 2 3; do
+            echo "::group::quark attempt $attempt"
+            git fetch origin "$BRANCH"
+            git reset --hard "origin/$BRANCH"
+
+            status=0
+            PYTHONPATH="$PWD/.quark-tool/src" QUARK_SHARE_API_LOG="$RUNNER_TEMP/quark-api.jsonl" \
+              python3 -m nxstore_quark publish \
+                --store-dir "$PWD" \
+                --cookies "$RUNNER_TEMP/quark_cookies.txt" || status=$?
+            if [[ "$status" -ne 0 ]]; then
+              echo "::warning::Quark sync incomplete; committing any refreshed links"
+            fi
+
+            if [[ -z "$(git status --porcelain)" ]]; then
+              echo "no link changes"
+              echo "::endgroup::"
+              exit 0
+            fi
+
+            git add -A
+            if git diff --cached --name-only | grep -q '^\.quark-tool/'; then
+              echo "::error::private Quark tool staged; refusing to commit"
+              exit 1
+            fi
+            git commit -m "publish(store): refresh quark links [skip ci]"
+            if git push origin "HEAD:$BRANCH"; then
+              echo "link changes pushed"
+              echo "::endgroup::"
+              exit 0
+            fi
+
+            echo "::warning::Branch advanced during Quark sync; retrying from latest $BRANCH"
+            echo "::endgroup::"
+          done
+
+          echo "::warning::Could not push Quark link updates; next run will retry"

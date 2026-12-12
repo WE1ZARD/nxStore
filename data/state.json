@@ -1,0 +1,414 @@
+{
+  "version": 1,
+  "root": "nxStore",
+  "folders": {
+    "AIO": {
+      "crc32": "03720aaf",
+      "size": 16710655,
+      "md5": "2ab0b282bc198ce7b9d0ee7f4d7c74da",
+      "uploaded_at": "2026-12-11T13:54:16"
+    },
+    "ANIMEX": {
+      "crc32": "4920d406",
+      "size": 15057887,
+      "md5": "33b02a276ad28296047317daec9763ef",
+      "uploaded_at": "2026-12-11T13:54:17"
+    },
+    "Aurora": {
+      "crc32": "32d30e3d",
+      "size": 400250,
+      "md5": "e2931b3b2bda8c4e3874854a514bb6b8",
+      "uploaded_at": "2026-12-11T13:54:17"
+    },
+    "BT_save_editor": {
+      "crc32": "9cf4a3cb",
+      "size": 36361382,
+      "md5": "c37d3198668026d31876e0ab2e53afbc",
+      "uploaded_at": "2026-12-11T13:54:18"
+    },
+    "Breeze": {
+      "crc32": "0c2217de",
+      "size": 9386511,
+      "md5": "5985e42582277aa919dc19163a3313b2",
+      "uploaded_at": "2026-12-11T13:54:18"
+    },
+    "CommonProblemResolver": {
+      "crc32": "422da61f",
+      "size": 54564,
+      "md5": "eaabf6ea31fa582c23b5e224e3809fea",
+      "uploaded_at": "2026-12-11T13:54:18"
+    },
+    "DBI_CN": {
+      "crc32": "761388c2",
+      "size": 5048709,
+      "md5": "49cd3eb03a106ea1eb0c84d013e23429",
+      "uploaded_at": "2026-12-11T13:54:19"
+    },
+    "DowngradeFixer": {
+      "crc32": "ef77604d",
+      "size": 88828,
+      "md5": "be15ee1aec86d005e77db082d037d6de",
+      "uploaded_at": "2026-12-11T13:54:19"
+    },
+    "EdiZon_offline": {
+      "crc32": "f7cb4fbd",
+      "size": 162487,
+      "md5": "d53147c7a8eb6fec9c6a9b532ddf8177",
+      "uploaded_at": "2026-12-11T13:54:19"
+    },
+    "EdiZon_online": {
+      "crc32": "b716303e",
+      "size": 709589,
+      "md5": "f2a1c3696105c10dff8a9276669a4052",
+      "uploaded_at": "2026-12-11T13:54:20"
+    },
+    "FPSLocker": {
+      "crc32": "a5aef97f",
+      "size": 678535,
+      "md5": "55d5a36d38c794ddcd26283120459b19",
+      "uploaded_at": "2026-12-11T13:54:20"
+    },
+    "Fizeau": {
+      "crc32": "e5366fd9",
+      "size": 499724,
+      "md5": "b0f0336abb01937a137c9a395c41a246",
+      "uploaded_at": "2026-12-11T13:54:20"
+    },
+    "GBAStation": {
+      "crc32": "76710da2",
+      "size": 16260384,
+      "md5": "56962513d0591a5a3b6259f4f330bbbc",
+      "uploaded_at": "2026-12-11T13:54:21"
+    },
+    "HKSaveAnalysis": {
+      "crc32": "b4340a2b",
+      "size": 21189103,
+      "md5": "f0f77a0e72d819dac46b10b7458b99ac",
+      "uploaded_at": "2026-12-11T13:54:21"
+    },
+    "JKSV": {
+      "crc32": "f533135d",
+      "size": 4576894,
+      "md5": "9af207ff2b3dd5c1115caca3a49c0b82",
+      "uploaded_at": "2026-12-11T13:54:22"
+    },
+    "KeyX": {
+      "crc32": "38a23ce8",
+      "size": 1002912,
+      "md5": "75631ceae031b9f72c84266a16df57e2",
+      "uploaded_at": "2026-12-11T13:54:22"
+    },
+    "KomaNX": {
+      "crc32": "feef2067",
+      "size": 21158966,
+      "md5": "c6120ce979f435c57ab64fd011530c04",
+      "uploaded_at": "2026-12-11T13:54:22"
+    },
+    "Lockpick_RCM": {
+      "crc32": "38b14c04",
+      "size": 94850,
+      "md5": "d23683a1a61500ab8718fd2b5ffcb24c",
+      "uploaded_at": "2026-12-11T13:54:23"
+    },
+    "Loopy": {
+      "crc32": "d04f775b",
+      "size": 8978799,
+      "md5": "2786a04d6ee13c5d7413f1447bdbafa9",
+      "uploaded_at": "2026-12-11T13:54:23"
+    },
+    "MasterVolume": {
+      "crc32": "ddbc2bb8",
+      "size": 437487,
+      "md5": "508b9d0209dc7b678af047b1cb5ee01b",
+      "uploaded_at": "2026-12-11T13:54:24"
+    },
+    "MissionControl-Patches": {
+      "crc32": "a0140e47",
+      "size": 19174,
+      "md5": "d04a67c9ea9be39286dc55549be4763d",
+      "uploaded_at": "2026-12-11T13:54:24"
+    },
+    "MissionControl": {
+      "crc32": "a016e03e",
+      "size": 205113,
+      "md5": "0dce7cacfadf5e1d69d3296c04928c46",
+      "uploaded_at": "2026-12-11T13:54:24"
+    },
+    "Moonlight": {
+      "crc32": "48606cfd",
+      "size": 8835056,
+      "md5": "d93a4414d23d2b5d01b077868b98df9c",
+      "uploaded_at": "2026-12-11T13:54:25"
+    },
+    "NSteamLink": {
+      "crc32": "eaa99e27",
+      "size": 12312460,
+      "md5": "c5cf7711c0c52917df05f6107bfd20e1",
+      "uploaded_at": "2026-12-11T13:54:25"
+    },
+    "NX-Cast": {
+      "crc32": "a94b480f",
+      "size": 19848907,
+      "md5": "6b70c936fdf71cbd3a712beddbe8716e",
+      "uploaded_at": "2026-12-11T13:54:26"
+    },
+    "NX-FanControl": {
+      "crc32": "93167b43",
+      "size": 342488,
+      "md5": "85247f92ec9e412b7d7832a8696f4137",
+      "uploaded_at": "2026-12-11T13:54:26"
+    },
+    "PNGShot": {
+      "crc32": "0439e3f8",
+      "size": 154685,
+      "md5": "92ed6a07cc36b539a16753a9bad1e30b",
+      "uploaded_at": "2026-12-11T13:54:26"
+    },
+    "ReShade": {
+      "crc32": "94623b64",
+      "size": 137309,
+      "md5": "156b75e3de7500ce39a6196a79396610",
+      "uploaded_at": "2026-12-11T13:54:27"
+    },
+    "ReverseNX-RT": {
+      "crc32": "eaaa02de",
+      "size": 141501,
+      "md5": "9bc7698f954bf1023147056f25a4eb93",
+      "uploaded_at": "2026-12-11T13:54:27"
+    },
+    "SaltyNX-Patches": {
+      "crc32": "656b4e35",
+      "size": 5498,
+      "md5": "4e26773cb6ba3459e8fc0cc508951b08",
+      "uploaded_at": "2026-12-11T13:54:27"
+    },
+    "SaltyNX": {
+      "crc32": "1b7ff853",
+      "size": 257217,
+      "md5": "73141fa46818ac2f65f47a60de94c12c",
+      "uploaded_at": "2026-12-11T13:54:28"
+    },
+    "Settings": {
+      "crc32": "d16c4037",
+      "size": 22998,
+      "md5": "91f7ebbc4df68ab839af7d4308a310c4",
+      "uploaded_at": "2026-12-11T13:54:28"
+    },
+    "Status-Monitor-Overlay": {
+      "crc32": "b083194e",
+      "size": 218034,
+      "md5": "7ed455a2dd9140ebf4d097ee5588c159",
+      "uploaded_at": "2026-12-11T13:54:28"
+    },
+    "SwitchTVBox": {
+      "crc32": "fdf41118",
+      "size": 67022664,
+      "md5": "7b26a02607a742a6cf2bf89beecc7006",
+      "uploaded_at": "2026-12-11T13:54:29"
+    },
+    "TOMOD": {
+      "crc32": "5d50e94b",
+      "size": 3476156,
+      "md5": "8ffb6443c6c59cd0fdb83bc0901eafaa",
+      "uploaded_at": "2026-12-11T13:54:29"
+    },
+    "ThemezerNX": {
+      "crc32": "d9ec282e",
+      "size": 9807931,
+      "md5": "266492c43cdba40bbbb5c2e944c9af6b",
+      "uploaded_at": "2026-12-11T13:54:30"
+    },
+    "TomoToolNX": {
+      "crc32": "7eba321c",
+      "size": 10191608,
+      "md5": "2ef3609d23d5c5fe0c7a22126cdafe18",
+      "uploaded_at": "2026-12-11T13:54:30"
+    },
+    "TotKUnexplored": {
+      "crc32": "b567c225",
+      "size": 59450114,
+      "md5": "c815b276457d3c58a8b540cb5a597a49",
+      "uploaded_at": "2026-12-11T13:54:30"
+    },
+    "Vita3K-nx": {
+      "crc32": "7cfd375e",
+      "size": 34665817,
+      "md5": "5067e7c05e6419b63e4524dfae535d1e",
+      "uploaded_at": "2026-12-11T13:54:31"
+    },
+    "WIZBOX": {
+      "crc32": "e942ae09",
+      "size": 1416809,
+      "md5": "90d1a8873967a771d716be01565a7922",
+      "uploaded_at": "2026-12-11T13:54:31"
+    },
+    "Warmboot-Extractor": {
+      "crc32": "5a58a9af",
+      "size": 52578,
+      "md5": "e5c84fc8fc77137396a3f42c0dc97973",
+      "uploaded_at": "2026-12-11T13:54:32"
+    },
+    "akira": {
+      "crc32": "046ba040",
+      "size": 11938713,
+      "md5": "6ebba7ca9ce81d2bb9b00ed32b5d0da2",
+      "uploaded_at": "2026-12-11T13:54:32"
+    },
+    "arcane": {
+      "crc32": "de432b0c",
+      "size": 310628,
+      "md5": "25e5e098be33024db29fd0e996f79dae",
+      "uploaded_at": "2026-12-11T13:54:32"
+    },
+    "autoSAVE": {
+      "crc32": "05ca0ac3",
+      "size": 373585,
+      "md5": "fd6b62dec156f1ee06ee93fe6e3e77ba",
+      "uploaded_at": "2026-12-11T13:54:33"
+    },
+    "battery_desync_fix_nx": {
+      "crc32": "4ff9b772",
+      "size": 137613,
+      "md5": "bde320d9d52b9adf02d5b1e7195defc3",
+      "uploaded_at": "2026-12-11T13:54:33"
+    },
+    "dvr-patches": {
+      "crc32": "99936479",
+      "size": 9272,
+      "md5": "60d557fa4b3eb14784ed79fca4419f18",
+      "uploaded_at": "2026-12-11T13:54:33"
+    },
+    "emuiibo": {
+      "crc32": "a5029de6",
+      "size": 629751,
+      "md5": "45d46ec85d2380db300d3668e7df9531",
+      "uploaded_at": "2026-12-11T13:54:34"
+    },
+    "equalizer": {
+      "crc32": "c402b450",
+      "size": 405866,
+      "md5": "7a0c3a64dc304e74587845070c3990da",
+      "uploaded_at": "2026-12-11T13:54:34"
+    },
+    "fanqiedong": {
+      "crc32": "ba629eb6",
+      "size": 13966771,
+      "md5": "51890a9c69abd88e22772cd1c49483a8",
+      "uploaded_at": "2026-12-11T13:54:35"
+    },
+    "ftpsrv": {
+      "crc32": "d42c5980",
+      "size": 124990,
+      "md5": "f8c096c38b5ac0062bce3a2001d7f51b",
+      "uploaded_at": "2026-12-11T13:54:35"
+    },
+    "hongguodong": {
+      "crc32": "efb0a9f4",
+      "size": 13636576,
+      "md5": "8ef6d1b54e5390e6a2585b0337e43935",
+      "uploaded_at": "2026-12-11T13:54:35"
+    },
+    "ldn_mitm": {
+      "crc32": "03998c06",
+      "size": 309919,
+      "md5": "876785b022797a82bed3d8a910b77ff3",
+      "uploaded_at": "2026-12-11T13:54:36"
+    },
+    "modchip-toolbox": {
+      "crc32": "405444e3",
+      "size": 55324,
+      "md5": "4f17a4ab507372cf704e110a81f62dca",
+      "uploaded_at": "2026-12-11T13:54:36"
+    },
+    "nyx-icon-en": {
+      "crc32": "cc0b62ae",
+      "size": 15659,
+      "md5": "30a3f543e7b1bd3e2848267e41c88392",
+      "uploaded_at": "2026-12-11T13:54:36"
+    },
+    "nyx-icon-zh": {
+      "crc32": "d8c34374",
+      "size": 19448,
+      "md5": "2a5eb8d6075c858faafa72366bd1d546",
+      "uploaded_at": "2026-12-11T13:54:37"
+    },
+    "ovl-record": {
+      "crc32": "afedd9a3",
+      "size": 288854,
+      "md5": "9824cdc5d732c94b43fb5b6e36a21302",
+      "uploaded_at": "2026-12-11T13:54:37"
+    },
+    "picofly_fw": {
+      "crc32": "4b409e6d",
+      "size": 43808,
+      "md5": "dc77d7a06cc2710444cce3e90641c4b1",
+      "uploaded_at": "2026-12-11T13:54:37"
+    },
+    "savehere": {
+      "crc32": "2aceb28b",
+      "size": 4954422,
+      "md5": "322977975f92a3bf34d48d131f664554",
+      "uploaded_at": "2026-12-11T13:54:38"
+    },
+    "sphaira": {
+      "crc32": "41a78d76",
+      "size": 1944103,
+      "md5": "b69d954c4384f85a5164bb6c6ce8ed89",
+      "uploaded_at": "2026-12-11T13:54:38"
+    },
+    "switch-frame-tap": {
+      "crc32": "0a13b2cc",
+      "size": 3545788,
+      "md5": "1b914b9450890b3f1d9689802897ec8a",
+      "uploaded_at": "2026-12-11T13:54:39"
+    },
+    "switchfin": {
+      "crc32": "57337857",
+      "size": 14173275,
+      "md5": "7c7bc59518b782d7e01845e0012d5778",
+      "uploaded_at": "2026-12-11T13:54:39"
+    },
+    "sys-clk": {
+      "crc32": "b331f8d7",
+      "size": 329600,
+      "md5": "a188e51316d5dfa5c1987764f4f2b525",
+      "uploaded_at": "2026-12-11T13:54:39"
+    },
+    "sys-con": {
+      "crc32": "76053cfe",
+      "size": 302497,
+      "md5": "ddfcd7f5c313d4ddfbf4f351c1f554d7",
+      "uploaded_at": "2026-12-11T13:54:40"
+    },
+    "sys-dock": {
+      "crc32": "38388d6c",
+      "size": 175766,
+      "md5": "394373967d36b9e349d0c9bf3d6f8d8a",
+      "uploaded_at": "2026-12-11T13:54:40"
+    },
+    "sys-env": {
+      "crc32": "57c0f934",
+      "size": 825627,
+      "md5": "b3d53a9d0c2c3caba9752e163fc13d3f",
+      "uploaded_at": "2026-12-11T13:54:40"
+    },
+    "sys-ticon": {
+      "crc32": "8c299f9e",
+      "size": 80677,
+      "md5": "3a9fd4237662de823f3d81c467532873",
+      "uploaded_at": "2026-12-11T13:54:41"
+    },
+    "sys-tune": {
+      "crc32": "29531e3a",
+      "size": 506972,
+      "md5": "2e1693b1b989cb02d6dbaac8037d9533",
+      "uploaded_at": "2026-12-11T13:54:41"
+    },
+    "wiliwili": {
+      "crc32": "1d3e6232",
+      "size": 19013086,
+      "md5": "61ea190d3aeaff0b1bac3ab3f64fabb7",
+      "uploaded_at": "2026-12-11T13:54:42"
+    }
+  }
+}

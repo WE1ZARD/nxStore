@@ -4,3 +4,9 @@ tools/__pycache__
 tools/serve_repo.py
 tools/icon_convertor.py
 gh_token.txt
+# 夸克登录凭据与探针日志绝不入库（nxStore 是公开仓库）
+data/quark_cookies.txt
+data/api_probe.jsonl
+*.cookie
+# CI 临时检出的私有夸克工具，绝不进入公开提交
+.quark-tool/

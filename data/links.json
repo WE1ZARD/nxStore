@@ -1,0 +1,707 @@
+{
+  "version": 1,
+  "root": "nxStore",
+  "folders": {
+    "AIO": {
+      "fid": "ede3d7da4a66440aa1e57313dc2de428",
+      "share_id": "328fc988890e",
+      "share_url": "https://pan.quark.cn/s/328fc988890e",
+      "title": "AIO",
+      "package": "AIO",
+      "version": "12.3.0",
+      "created_at": "2026-12-11T13:54:52",
+      "updated_at": "2026-12-11T13:54:52"
+    },
+    "akira": {
+      "fid": "566a71e348534b7babab8ef99018afb6",
+      "share_id": "c7d23162a993",
+      "share_url": "https://pan.quark.cn/s/c7d23162a993",
+      "title": "akira",
+      "package": "akira",
+      "version": "1.0.8",
+      "created_at": "2026-12-11T13:54:56",
+      "updated_at": "2026-12-11T13:54:56"
+    },
+    "ANIMEX": {
+      "fid": "33e81b9dbbf643bcb372a5c81ea789e7",
+      "share_id": "9bd2508b1cd7",
+      "share_url": "https://pan.quark.cn/s/9bd2508b1cd7",
+      "title": "ANIMEX",
+      "package": "ANIMEX",
+      "version": "2.0.6",
+      "created_at": "2026-12-11T13:55:00",
+      "updated_at": "2026-12-11T13:55:00"
+    },
+    "arcane": {
+      "fid": "6bafad9ff9e04adaada438b20534eb11",
+      "share_id": "a0a30ba2e56f",
+      "share_url": "https://pan.quark.cn/s/a0a30ba2e56f",
+      "title": "Arcane",
+      "package": "arcane",
+      "version": "4.1.4",
+      "created_at": "2026-12-11T13:55:04",
+      "updated_at": "2026-12-11T13:55:04"
+    },
+    "Aurora": {
+      "fid": "dec9334f52ca471b96f72eb3feeb01f9",
+      "share_id": "3b4b63676d26",
+      "share_url": "https://pan.quark.cn/s/3b4b63676d26",
+      "title": "Aurora",
+      "package": "Aurora",
+      "version": "12.3.7261",
+      "created_at": "2026-12-11T13:55:08",
+      "updated_at": "2026-12-11T13:55:08"
+    },
+    "autoSAVE": {
+      "fid": "ff21a37334ae45979aa473f5ed3b376b",
+      "share_id": "c62ba5cf2de4",
+      "share_url": "https://pan.quark.cn/s/c62ba5cf2de4",
+      "title": "autoSAVE",
+      "package": "autoSAVE",
+      "version": "1.1.2",
+      "created_at": "2026-12-11T13:55:12",
+      "updated_at": "2026-12-11T13:55:12"
+    },
+    "battery_desync_fix_nx": {
+      "fid": "dd4f8eb891ae46abb85ab1a8e4e7eb95",
+      "share_id": "4a8a0784eb1c",
+      "share_url": "https://pan.quark.cn/s/4a8a0784eb1c",
+      "title": "Battery Desync Fix",
+      "package": "battery_desync_fix_nx",
+      "version": "1.5.1",
+      "created_at": "2026-12-11T13:55:16",
+      "updated_at": "2026-12-11T13:55:16"
+    },
+    "Breeze": {
+      "fid": "84bbc6d9ff064f589ec7781087c5e401",
+      "share_id": "4a5b747c5df3",
+      "share_url": "https://pan.quark.cn/s/4a5b747c5df3",
+      "title": "Breeze",
+      "package": "Breeze",
+      "version": "beta129.06",
+      "created_at": "2026-12-11T13:55:20",
+      "updated_at": "2026-12-11T13:55:20"
+    },
+    "BT_save_editor": {
+      "fid": "1ba32cbc288149dc9761e1db86e1ddc2",
+      "share_id": "48f9ea32e94c",
+      "share_url": "https://pan.quark.cn/s/48f9ea32e94c",
+      "title": "BT save editor",
+      "package": "BT_save_editor",
+      "version": "1.0.2",
+      "created_at": "2026-12-11T13:55:25",
+      "updated_at": "2026-12-11T13:55:25"
+    },
+    "CommonProblemResolver": {
+      "fid": "4fe24553ac5e4584812764d0c876a776",
+      "share_id": "39faaf76f0b5",
+      "share_url": "https://pan.quark.cn/s/39faaf76f0b5",
+      "title": "Common Problem Resolver",
+      "package": "CommonProblemResolver",
+      "version": "0.3.4",
+      "created_at": "2026-12-11T13:55:29",
+      "updated_at": "2026-12-11T13:55:29"
+    },
+    "DBI_CN": {
+      "fid": "8f6fc73ffe69486bb4f35c0944c4a077",
+      "share_id": "0eea899a9232",
+      "share_url": "https://pan.quark.cn/s/0eea899a9232",
+      "title": "DBI_CN",
+      "package": "DBI_CN",
+      "version": "898",
+      "created_at": "2026-12-11T13:55:33",
+      "updated_at": "2026-12-11T13:55:33"
+    },
+    "DowngradeFixer": {
+      "fid": "fcaa3fc11fd447f2ba307e1ee87208e8",
+      "share_id": "d21f9f2f5ac3",
+      "share_url": "https://pan.quark.cn/s/d21f9f2f5ac3",
+      "title": "Downgrade Fixer",
+      "package": "DowngradeFixer",
+      "version": "1.0.1",
+      "created_at": "2026-12-11T13:55:38",
+      "updated_at": "2026-12-11T13:55:38"
+    },
+    "dvr-patches": {
+      "fid": "9aad1d06313545bfaf97e9a5a57f2093",
+      "share_id": "50e8d6f7503d",
+      "share_url": "https://pan.quark.cn/s/50e8d6f7503d",
+      "title": "dvr-patches",
+      "package": "dvr-patches",
+      "version": "fw-23.0.1",
+      "created_at": "2026-12-11T13:55:42",
+      "updated_at": "2026-12-11T13:55:42"
+    },
+    "EdiZon_offline": {
+      "fid": "5eb0c3d715804955aaea577d9bd606a5",
+      "share_id": "fa76e8d5d720",
+      "share_url": "https://pan.quark.cn/s/fa76e8d5d720",
+      "title": "EdiZon Offline",
+      "package": "EdiZon_offline",
+      "version": "1.3.0",
+      "created_at": "2026-12-11T13:55:46",
+      "updated_at": "2026-12-11T13:55:46"
+    },
+    "EdiZon_online": {
+      "fid": "bf4d634f09c64973b7a9d5fc72d67e1a",
+      "share_id": "aeb7a317136e",
+      "share_url": "https://pan.quark.cn/s/aeb7a317136e",
+      "title": "EdiZon Online",
+      "package": "EdiZon_online",
+      "version": "2.3.1",
+      "created_at": "2026-12-11T13:55:51",
+      "updated_at": "2026-12-11T13:55:51"
+    },
+    "emuiibo": {
+      "fid": "6c4c165dae5347c29811fb68952b9ebb",
+      "share_id": "f180d3aa5d25",
+      "share_url": "https://pan.quark.cn/s/f180d3aa5d25",
+      "title": "emuiibo",
+      "package": "emuiibo",
+      "version": "1.1.3",
+      "created_at": "2026-12-11T13:55:55",
+      "updated_at": "2026-12-11T13:55:55"
+    },
+    "equalizer": {
+      "fid": "3b8e62dccbb644208aeb26a23e77d4f2",
+      "share_id": "00a35686c83b",
+      "share_url": "https://pan.quark.cn/s/00a35686c83b",
+      "title": "equalizer",
+      "package": "equalizer",
+      "version": "1.0.0",
+      "created_at": "2026-12-11T13:55:59",
+      "updated_at": "2026-12-11T13:55:59"
+    },
+    "fanqiedong": {
+      "fid": "eab477dc1afc494d9caa9cf68bf38813",
+      "share_id": "3cc606d6c6d4",
+      "share_url": "https://pan.quark.cn/s/3cc606d6c6d4",
+      "title": "番茄冻小说",
+      "package": "fanqiedong",
+      "version": "2.9.805",
+      "created_at": "2026-12-11T13:56:03",
+      "updated_at": "2026-12-11T13:56:03"
+    },
+    "Fizeau": {
+      "fid": "b4f43222118043f9acb59a85d2ea830f",
+      "share_id": "f9343653a045",
+      "share_url": "https://pan.quark.cn/s/f9343653a045",
+      "title": "Fizeau",
+      "package": "Fizeau",
+      "version": "2.8.2+r7+cn",
+      "created_at": "2026-12-11T13:56:08",
+      "updated_at": "2026-12-11T13:56:08"
+    },
+    "FPSLocker": {
+      "fid": "2726b797838647df8f87749c8a54903a",
+      "share_id": "1a70acdeb22e",
+      "share_url": "https://pan.quark.cn/s/1a70acdeb22e",
+      "title": "FPSLocker",
+      "package": "FPSLocker",
+      "version": "3.5.1",
+      "created_at": "2026-12-11T13:56:12",
+      "updated_at": "2026-12-11T13:56:12"
+    },
+    "ftpsrv": {
+      "fid": "222e23ab98c746c8a33461021ebbf37a",
+      "share_id": "38610ba86648",
+      "share_url": "https://pan.quark.cn/s/38610ba86648",
+      "title": "ftpsrv",
+      "package": "ftpsrv",
+      "version": "1.3.0",
+      "created_at": "2026-12-11T13:56:16",
+      "updated_at": "2026-12-11T13:56:16"
+    },
+    "GBAStation": {
+      "fid": "a275924e25ef4611a1bee0565cc2897a",
+      "share_id": "0dfbc3f5c711",
+      "share_url": "https://pan.quark.cn/s/0dfbc3f5c711",
+      "title": "GBAStation",
+      "package": "GBAStation",
+      "version": "0.3.15",
+      "created_at": "2026-12-11T13:56:21",
+      "updated_at": "2026-12-11T13:56:21"
+    },
+    "HKSaveAnalysis": {
+      "fid": "1570fbef89f4424f86117aff94a13238",
+      "share_id": "3581ea29ba42",
+      "share_url": "https://pan.quark.cn/s/3581ea29ba42",
+      "title": "HKSaveAnalysis",
+      "package": "HKSaveAnalysis",
+      "version": "1.0.0",
+      "created_at": "2026-12-11T13:56:25",
+      "updated_at": "2026-12-11T13:56:25"
+    },
+    "hongguodong": {
+      "fid": "6855c47a0b254684be74b0648a425b44",
+      "share_id": "5d28e1334c4d",
+      "share_url": "https://pan.quark.cn/s/5d28e1334c4d",
+      "title": "红果冻",
+      "package": "hongguodong",
+      "version": "2.4.304",
+      "created_at": "2026-12-11T13:56:29",
+      "updated_at": "2026-12-11T13:56:29"
+    },
+    "JKSV": {
+      "fid": "58e3e752606545c589776447ab38d49c",
+      "share_id": "6ddfec2ee94e",
+      "share_url": "https://pan.quark.cn/s/6ddfec2ee94e",
+      "title": "JKSV",
+      "package": "JKSV",
+      "version": "2026.09.11",
+      "created_at": "2026-12-11T13:56:33",
+      "updated_at": "2026-12-11T13:56:33"
+    },
+    "KeyX": {
+      "fid": "d5bf0dc32dd9417588813e689991b836",
+      "share_id": "527ae413dc6c",
+      "share_url": "https://pan.quark.cn/s/527ae413dc6c",
+      "title": "KeyX",
+      "package": "KeyX",
+      "version": "1.5.8",
+      "created_at": "2026-12-11T13:56:38",
+      "updated_at": "2026-12-11T13:56:38"
+    },
+    "KomaNX": {
+      "fid": "6dea0c8cfdd04e2182b299ac3065588e",
+      "share_id": "74561302c237",
+      "share_url": "https://pan.quark.cn/s/74561302c237",
+      "title": "KomaNX",
+      "package": "KomaNX",
+      "version": "2.0.0",
+      "created_at": "2026-12-11T13:56:42",
+      "updated_at": "2026-12-11T13:56:42"
+    },
+    "ldn_mitm": {
+      "fid": "4646aadc2a81401eb6b51c77a09a48f9",
+      "share_id": "4f3a417c83a2",
+      "share_url": "https://pan.quark.cn/s/4f3a417c83a2",
+      "title": "ldn_mitm",
+      "package": "ldn_mitm",
+      "version": "1.24.5",
+      "created_at": "2026-12-11T13:56:46",
+      "updated_at": "2026-12-11T13:56:46"
+    },
+    "Lockpick_RCM": {
+      "fid": "f2dc673c921b45628824c4023d5baeaf",
+      "share_id": "b85355a0e94b",
+      "share_url": "https://pan.quark.cn/s/b85355a0e94b",
+      "title": "Lockpick_RCM",
+      "package": "Lockpick_RCM",
+      "version": "2.0.1.0",
+      "created_at": "2026-12-11T13:56:51",
+      "updated_at": "2026-12-11T13:56:51"
+    },
+    "Loopy": {
+      "fid": "63db7224a05042e1832fe9be04659855",
+      "share_id": "826e2a71d96c",
+      "share_url": "https://pan.quark.cn/s/826e2a71d96c",
+      "title": "Loopy",
+      "package": "Loopy",
+      "version": "2.13",
+      "created_at": "2026-12-11T13:56:55",
+      "updated_at": "2026-12-11T13:56:55"
+    },
+    "MasterVolume": {
+      "fid": "a5281702c8f54749a84eaa2a1e454500",
+      "share_id": "61647847ac4b",
+      "share_url": "https://pan.quark.cn/s/61647847ac4b",
+      "title": "MasterVolume",
+      "package": "MasterVolume",
+      "version": "1.2.5",
+      "created_at": "2026-12-11T13:57:00",
+      "updated_at": "2026-12-11T13:57:00"
+    },
+    "MissionControl": {
+      "fid": "6a3926373fcf49ee99312828175437aa",
+      "share_id": "14625112ea99",
+      "share_url": "https://pan.quark.cn/s/14625112ea99",
+      "title": "MissionControl",
+      "package": "MissionControl",
+      "version": "0.16.2",
+      "created_at": "2026-12-11T13:57:04",
+      "updated_at": "2026-12-11T13:57:04"
+    },
+    "MissionControl-Patches": {
+      "fid": "8e52209850614966b14d770a5caf0878",
+      "share_id": "84481c40c6f5",
+      "share_url": "https://pan.quark.cn/s/84481c40c6f5",
+      "title": "MissionControl-Patches",
+      "package": "MissionControl-Patches",
+      "version": "23.5.0",
+      "created_at": "2026-12-11T13:57:08",
+      "updated_at": "2026-12-11T13:57:08"
+    },
+    "modchip-toolbox": {
+      "fid": "fc17ec23d2784af985057ad72390ee2c",
+      "share_id": "555a36fdb5e2",
+      "share_url": "https://pan.quark.cn/s/555a36fdb5e2",
+      "title": "Modchip Toolbox",
+      "package": "modchip-toolbox",
+      "version": "1.0.3",
+      "created_at": "2026-12-11T13:57:13",
+      "updated_at": "2026-12-11T13:57:13"
+    },
+    "Moonlight": {
+      "fid": "3f0507846ae3467dac75e125be5aa112",
+      "share_id": "4ce9051d63f3",
+      "share_url": "https://pan.quark.cn/s/4ce9051d63f3",
+      "title": "Moonlight",
+      "package": "Moonlight",
+      "version": "1.5.0",
+      "created_at": "2026-12-11T13:57:17",
+      "updated_at": "2026-12-11T13:57:17"
+    },
+    "NSteamLink": {
+      "fid": "0afc964fccf140449a774acffa37115a",
+      "share_id": "2f7f888a59d5",
+      "share_url": "https://pan.quark.cn/s/2f7f888a59d5",
+      "title": "NSteamlink",
+      "package": "NSteamLink",
+      "version": "0.7.3",
+      "created_at": "2026-12-11T13:57:21",
+      "updated_at": "2026-12-11T13:57:21"
+    },
+    "NX-Cast": {
+      "fid": "dffdbfb3ede54d81a8618faabc9f2810",
+      "share_id": "23a730d2b502",
+      "share_url": "https://pan.quark.cn/s/23a730d2b502",
+      "title": "NX-Cast",
+      "package": "NX-Cast",
+      "version": "continuous",
+      "created_at": "2026-12-11T13:57:26",
+      "updated_at": "2026-12-11T13:57:26"
+    },
+    "NX-FanControl": {
+      "fid": "42fc9bdd128c44c28b866b79e7756059",
+      "share_id": "3a5b71e5dff5",
+      "share_url": "https://pan.quark.cn/s/3a5b71e5dff5",
+      "title": "NX-FanControl",
+      "package": "NX-FanControl",
+      "version": "1.1.2",
+      "created_at": "2026-12-11T13:57:30",
+      "updated_at": "2026-12-11T13:57:30"
+    },
+    "nyx-icon-en": {
+      "fid": "e159fa65fe044da2b0e908a967a0de53",
+      "share_id": "156d58d77eda",
+      "share_url": "https://pan.quark.cn/s/156d58d77eda",
+      "title": "Nyx Icon EN",
+      "package": "nyx-icon-en",
+      "version": "1.0.0",
+      "created_at": "2026-12-11T13:57:34",
+      "updated_at": "2026-12-11T13:57:34"
+    },
+    "nyx-icon-zh": {
+      "fid": "73db99db846c400ea2745472a9b53945",
+      "share_id": "c5dd7debf75e",
+      "share_url": "https://pan.quark.cn/s/c5dd7debf75e",
+      "title": "Nyx Icon ZH",
+      "package": "nyx-icon-zh",
+      "version": "1.0.0",
+      "created_at": "2026-12-11T13:57:38",
+      "updated_at": "2026-12-11T13:57:38"
+    },
+    "ovl-record": {
+      "fid": "7f8b7006a637457ea2bfa8541416cc65",
+      "share_id": "b00778225bfe",
+      "share_url": "https://pan.quark.cn/s/b00778225bfe",
+      "title": "ovl-record",
+      "package": "ovl-record",
+      "version": "1.0.0",
+      "created_at": "2026-12-11T13:57:43",
+      "updated_at": "2026-12-11T13:57:43"
+    },
+    "picofly_fw": {
+      "fid": "5402806c416b4625b768cb18e6074c25",
+      "share_id": "13480562fe7f",
+      "share_url": "https://pan.quark.cn/s/13480562fe7f",
+      "title": "Picofly Firmware",
+      "package": "picofly_fw",
+      "version": "2.80",
+      "created_at": "2026-12-11T13:57:47",
+      "updated_at": "2026-12-11T13:57:47"
+    },
+    "PNGShot": {
+      "fid": "fd3faa30e0b94952882c7692fe415664",
+      "share_id": "73b8fe2d4a43",
+      "share_url": "https://pan.quark.cn/s/73b8fe2d4a43",
+      "title": "PNGShot",
+      "package": "PNGShot",
+      "version": "2.6.1",
+      "created_at": "2026-12-11T13:57:51",
+      "updated_at": "2026-12-11T13:57:51"
+    },
+    "ReShade": {
+      "fid": "cafd39d6b1034ca3a5dc21f9c192e955",
+      "share_id": "ee7f691fa075",
+      "share_url": "https://pan.quark.cn/s/ee7f691fa075",
+      "title": "ReShade",
+      "package": "ReShade",
+      "version": "1.2.3",
+      "created_at": "2026-12-11T13:57:55",
+      "updated_at": "2026-12-11T13:57:55"
+    },
+    "ReverseNX-RT": {
+      "fid": "de1bbdb1e78b487c8356b40135a71ff8",
+      "share_id": "847fac9cd647",
+      "share_url": "https://pan.quark.cn/s/847fac9cd647",
+      "title": "ReverseNX-RT",
+      "package": "ReverseNX-RT",
+      "version": "2.2.8",
+      "created_at": "2026-12-11T13:58:00",
+      "updated_at": "2026-12-11T13:58:00"
+    },
+    "SaltyNX": {
+      "fid": "cd3f7c08babe423a9140d9d6bae5b6b6",
+      "share_id": "45e8ffa0f1f2",
+      "share_url": "https://pan.quark.cn/s/45e8ffa0f1f2",
+      "title": "SaltyNX",
+      "package": "SaltyNX",
+      "version": "2.1.4",
+      "created_at": "2026-12-11T13:58:04",
+      "updated_at": "2026-12-11T13:58:04"
+    },
+    "SaltyNX-Patches": {
+      "fid": "e714ef9387ea49f3b4fa39163189bf16",
+      "share_id": "2210f562e3f8",
+      "share_url": "https://pan.quark.cn/s/2210f562e3f8",
+      "title": "SaltyNX-Patches",
+      "package": "SaltyNX-Patches",
+      "version": "1.9.1",
+      "created_at": "2026-12-11T13:58:08",
+      "updated_at": "2026-12-11T13:58:08"
+    },
+    "savehere": {
+      "fid": "298db52d7fc547dfa235a7665dea4294",
+      "share_id": "53b2393f2270",
+      "share_url": "https://pan.quark.cn/s/53b2393f2270",
+      "title": "savehere",
+      "package": "savehere",
+      "version": "1.0",
+      "created_at": "2026-12-11T13:58:13",
+      "updated_at": "2026-12-11T13:58:13"
+    },
+    "SDK18": {
+      "fid": "15ee51cef8c648e8b94344e44adce5af",
+      "share_id": "d51d6d6eb6d2",
+      "share_url": "https://pan.quark.cn/s/d51d6d6eb6d2",
+      "title": "SDK 18",
+      "package": "SDK18",
+      "version": "18.1.0",
+      "created_at": "2026-12-11T13:58:17",
+      "updated_at": "2026-12-11T13:58:17"
+    },
+    "SDK19": {
+      "fid": "86c8e5578ede4c2898023ab624b3315c",
+      "share_id": "916b6ab740e7",
+      "share_url": "https://pan.quark.cn/s/916b6ab740e7",
+      "title": "SDK 19",
+      "package": "SDK19",
+      "version": "19.0.1",
+      "created_at": "2026-12-11T13:58:21",
+      "updated_at": "2026-12-11T13:58:21"
+    },
+    "Settings": {
+      "fid": "ec86f49735fe45038f0e28856f57b8aa",
+      "share_id": "74be93c20848",
+      "share_url": "https://pan.quark.cn/s/74be93c20848",
+      "title": "Settings",
+      "package": "Settings",
+      "version": "3.6.1",
+      "created_at": "2026-12-11T13:58:26",
+      "updated_at": "2026-12-11T13:58:26"
+    },
+    "sphaira": {
+      "fid": "a61de18ecf014d81bbd08007cf6e94d8",
+      "share_id": "6d9c88193498",
+      "share_url": "https://pan.quark.cn/s/6d9c88193498",
+      "title": "sphaira",
+      "package": "sphaira",
+      "version": "2.1.1",
+      "created_at": "2026-12-11T13:58:30",
+      "updated_at": "2026-12-11T13:58:30"
+    },
+    "Status-Monitor-Overlay": {
+      "fid": "acbf247d5f1746289a66348ca04ca314",
+      "share_id": "c39934e7f6bf",
+      "share_url": "https://pan.quark.cn/s/c39934e7f6bf",
+      "title": "Status-Monitor-Overlay",
+      "package": "Status-Monitor-Overlay",
+      "version": "1.7.7",
+      "created_at": "2026-12-11T13:58:34",
+      "updated_at": "2026-12-11T13:58:34"
+    },
+    "switch-frame-tap": {
+      "fid": "00c7eaedc8934faeb80e5b84327e82bd",
+      "share_id": "1c721ff06351",
+      "share_url": "https://pan.quark.cn/s/1c721ff06351",
+      "title": "Switch Frame Tap",
+      "package": "switch-frame-tap",
+      "version": "0.7.27-beta3",
+      "created_at": "2026-12-11T13:58:39",
+      "updated_at": "2026-12-11T13:58:39"
+    },
+    "switchfin": {
+      "fid": "607939f6b3b44fd1a4c96d1edb661733",
+      "share_id": "25054351f6b6",
+      "share_url": "https://pan.quark.cn/s/25054351f6b6",
+      "title": "Switchfin",
+      "package": "switchfin",
+      "version": "0.9.3",
+      "created_at": "2026-12-11T13:58:43",
+      "updated_at": "2026-12-11T13:58:43"
+    },
+    "SwitchTVBox": {
+      "fid": "8cfec208cf3d4282bf62a04769238be8",
+      "share_id": "d9e825656ad8",
+      "share_url": "https://pan.quark.cn/s/d9e825656ad8",
+      "title": "Switch TVBox",
+      "package": "SwitchTVBox",
+      "version": "1.0.42",
+      "created_at": "2026-12-11T13:58:47",
+      "updated_at": "2026-12-11T13:58:47"
+    },
+    "sys-clk": {
+      "fid": "4bd59bd557434987b69e8ac55d029d4b",
+      "share_id": "008664d6fc3f",
+      "share_url": "https://pan.quark.cn/s/008664d6fc3f",
+      "title": "sys-clk",
+      "package": "sys-clk",
+      "version": "3.5.1",
+      "created_at": "2026-12-11T13:58:51",
+      "updated_at": "2026-12-11T13:58:51"
+    },
+    "sys-con": {
+      "fid": "5474f0ee1f3c4c589ac13b7f645140ca",
+      "share_id": "71e0b8d5aaf3",
+      "share_url": "https://pan.quark.cn/s/71e0b8d5aaf3",
+      "title": "sys-con",
+      "package": "sys-con",
+      "version": "2.1.3",
+      "created_at": "2026-12-11T13:58:56",
+      "updated_at": "2026-12-11T13:58:56"
+    },
+    "sys-dock": {
+      "fid": "06fb5549f00a4967a527173d5392810a",
+      "share_id": "972db4652c79",
+      "share_url": "https://pan.quark.cn/s/972db4652c79",
+      "title": "sys-dock",
+      "package": "sys-dock",
+      "version": "1.0.2",
+      "created_at": "2026-12-11T13:59:00",
+      "updated_at": "2026-12-11T13:59:00"
+    },
+    "sys-env": {
+      "fid": "7c4d75ecc82144be8fc2614c03868738",
+      "share_id": "cba06576da2c",
+      "share_url": "https://pan.quark.cn/s/cba06576da2c",
+      "title": "sys-env",
+      "package": "sys-env",
+      "version": "1.1.0",
+      "created_at": "2026-12-11T13:59:04",
+      "updated_at": "2026-12-11T13:59:04"
+    },
+    "sys-ticon": {
+      "fid": "d27e0fb43e484d3798faf6fa2ffcd673",
+      "share_id": "b8c996da52a6",
+      "share_url": "https://pan.quark.cn/s/b8c996da52a6",
+      "title": "sys-ticon",
+      "package": "sys-ticon",
+      "version": "1.0.10",
+      "created_at": "2026-12-11T13:59:09",
+      "updated_at": "2026-12-11T13:59:09"
+    },
+    "sys-tune": {
+      "fid": "db74a23614024b3ab0d418463264147b",
+      "share_id": "f71ee36f6169",
+      "share_url": "https://pan.quark.cn/s/f71ee36f6169",
+      "title": "sys-tune",
+      "package": "sys-tune",
+      "version": "2.1.0+r5",
+      "created_at": "2026-12-11T13:59:13",
+      "updated_at": "2026-12-11T13:59:13"
+    },
+    "ThemezerNX": {
+      "fid": "79d947498bcc4b588f458cbd6a855311",
+      "share_id": "54fdef2dfcca",
+      "share_url": "https://pan.quark.cn/s/54fdef2dfcca",
+      "title": "ThemezerNX",
+      "package": "ThemezerNX",
+      "version": "3.0.2",
+      "created_at": "2026-12-11T13:59:17",
+      "updated_at": "2026-12-11T13:59:17"
+    },
+    "TOMOD": {
+      "fid": "8e608323fcdb4fa09bd912fcce6597b9",
+      "share_id": "82a442b0b098",
+      "share_url": "https://pan.quark.cn/s/82a442b0b098",
+      "title": "TOMOD",
+      "package": "TOMOD",
+      "version": "4.4.3",
+      "created_at": "2026-12-11T13:59:21",
+      "updated_at": "2026-12-11T13:59:21"
+    },
+    "TomoToolNX": {
+      "fid": "50517bdd6e81463c81abb8e2b45c6289",
+      "share_id": "9054242bc0fa",
+      "share_url": "https://pan.quark.cn/s/9054242bc0fa",
+      "title": "TomoToolNX",
+      "package": "TomoToolNX",
+      "version": "1.3.10",
+      "created_at": "2026-12-11T13:59:26",
+      "updated_at": "2026-12-11T13:59:26"
+    },
+    "TotKUnexplored": {
+      "fid": "08421c46fb004916a9f6db339d72c431",
+      "share_id": "68a81235e067",
+      "share_url": "https://pan.quark.cn/s/68a81235e067",
+      "title": "TotKUnexplored",
+      "package": "TotKUnexplored",
+      "version": "1.0.4",
+      "created_at": "2026-12-11T13:59:30",
+      "updated_at": "2026-12-11T13:59:30"
+    },
+    "Vita3K-nx": {
+      "fid": "7d5fc576312242ac909c80d634a80d6c",
+      "share_id": "4076b5b79dfe",
+      "share_url": "https://pan.quark.cn/s/4076b5b79dfe",
+      "title": "Vita3K",
+      "package": "Vita3K-nx",
+      "version": "1.5.1",
+      "created_at": "2026-12-11T13:59:34",
+      "updated_at": "2026-12-11T13:59:34"
+    },
+    "Warmboot-Extractor": {
+      "fid": "639f737d363240259e3d1e2cca2a825c",
+      "share_id": "1a60d5582a2f",
+      "share_url": "https://pan.quark.cn/s/1a60d5582a2f",
+      "title": "Warmboot Extractor",
+      "package": "Warmboot-Extractor",
+      "version": "1.1.0",
+      "created_at": "2026-12-11T13:59:39",
+      "updated_at": "2026-12-11T13:59:39"
+    },
+    "wiliwili": {
+      "fid": "a51dcffb7350431f921577fbba8f4dbc",
+      "share_id": "98c0b669362c",
+      "share_url": "https://pan.quark.cn/s/98c0b669362c",
+      "title": "wiliwili",
+      "package": "wiliwili",
+      "version": "1.6.1",
+      "created_at": "2026-12-11T13:59:43",
+      "updated_at": "2026-12-11T13:59:43"
+    },
+    "WIZBOX": {
+      "fid": "985617020c384643b2c0c89dbd932276",
+      "share_id": "89dbf07ab371",
+      "share_url": "https://pan.quark.cn/s/89dbf07ab371",
+      "title": "WIZBOX",
+      "package": "WIZBOX",
+      "version": "2.6.1",
+      "created_at": "2026-12-11T13:59:47",
+      "updated_at": "2026-12-11T13:59:47"
+    }
+  },
+  "updated_at": "2026-12-11T13:59:47"
+}
