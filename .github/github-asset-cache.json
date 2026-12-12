@@ -1,8 +1,8 @@
 {
     "packages": {
         "AIO": {
-            "version": "12.3.0",
-            "asset_id": 865907410
+            "version": "12.3.1",
+            "asset_id": 870254574
         },
         "ANIMEX": {
             "version": "2.0.7",
