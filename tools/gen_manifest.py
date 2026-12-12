@@ -309,12 +309,29 @@ def github_repo_of(data):
     return None
 
 
+# 多平台 release: 同一包名的桌面/移动端构建与 Switch 版共存
+# (如 switch-frame-tap 同时发 macos-arm64.zip / windows-viewer.zip / switch.zip)。
+# 资产顺序由 API 决定, 不区分平台就会选中桌面版。
+OTHER_PLATFORM_RE = re.compile(
+    r"(?:^|[-_.])(?:android|appimage|flatpak|ios|linux|macos|osx|windows"
+    r"|win32|win64|wgt)(?:[-_.]|$)")
+
+
+def _prefer_switch_assets(assets):
+    """无其它平台标记的资产排前面 (稳定排序, 保留 API 原有顺序)."""
+    def rank(asset):
+        return 1 if OTHER_PLATFORM_RE.search(asset.get("name", "").lower()) else 0
+    return sorted(assets, key=rank)
+
+
 def github_pick_asset(assets, name, pattern=None, strict=False):
     """在 release 资产里挑最匹配的一个 (返回 asset dict 或 None).
 
     优先级: github_asset 显式模式 (fnmatch) > 精确 {name}{ext} >
     前缀 {name}-/{name}_ (忽略 -/_ 差异) > 前缀 {name} > 该扩展名任意资产.
     这样即使 release 里有多个 zip (分平台/源码包等), 也能稳定选中包名的那个.
+    同级候选中优先不含其它平台标记 (macos/windows/linux/android...) 的资产,
+    避免多平台 release 按 API 顺序选中桌面版.
     strict=True 时不接受「该扩展名任意资产」兜底, 用于在多应用共仓库时判断
     某个 release 是否属于本包."""
     if pattern:
@@ -338,12 +355,12 @@ def github_pick_asset(assets, name, pattern=None, strict=False):
                     if a.get("name", "").lower().endswith(ext)
                     and a.get("name", "").lower().startswith(name.lower())]
         if pref:
-            return pref[0]
+            return _prefer_switch_assets(pref)[0]
         if strict:
             continue
         fallback = [a for a in assets if a.get("name", "").lower().endswith(ext)]
         if fallback:
-            return fallback[0]
+            return _prefer_switch_assets(fallback)[0]
     return None
 
 
