@@ -95,4 +95,8 @@ jobs:
         if: steps.commit.outputs.changed == 'true' && env.DISPATCH_TOKEN != ''
         env:
           GH_TOKEN: ${{ secrets.DISPATCH_TOKEN }}
-        run: gh api repos/WE1ZARD/nxStore-quark/dispatches -f event_type=nxstore-updated
+        # 夸克镜像是旁路同步，token 失效或仓库不可见时不应把主发布流程标红。
+        run: |
+          if ! gh api repos/WE1ZARD/nxStore-quark/dispatches -f event_type=nxstore-updated; then
+            echo "::warning::Quark sync dispatch failed; check DISPATCH_TOKEN access to WE1ZARD/nxStore-quark"
+          fi
