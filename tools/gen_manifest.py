@@ -939,8 +939,8 @@ def classify(rel: str, g_dirs) -> str:
     return "G" if rel.split("/", 1)[0] in g_dirs else "U"
 
 
-ICON_MAX_SIDE = 128  # 图标/封面最长边上限 (px)
-ICON_EXT = ".avif"  # 图标/封面统一输出格式
+ICON_MAX_SIDE = 128  # 图标最长边上限 (px)
+ICON_EXT = ".avif"  # 图标统一输出格式
 ICON_QUALITY = 90
 # 上传图片允许的输入扩展名 (转换前格式不做要求, 输出统一为 AVIF)
 ICON_SOURCE_EXTS = (".jpg", ".jpeg", ".png", ".avif")
@@ -1270,7 +1270,7 @@ def load_repo_json(path: str):
 
 
 def process_upload(root: str, dry_run: bool):
-    """处理 upload/ 原始输入: zip -> zips/, 图片 -> avif 图标/封面, json -> info.json + repo.json."""
+    """处理 upload/ 原始输入: zip -> zips/, 图片 -> avif 图标, json -> info.json + repo.json."""
     upload_dir = os.path.join(root, "upload")
     if not os.path.isdir(upload_dir):
         return None
@@ -1515,35 +1515,6 @@ def process_upload(root: str, dry_run: bool):
         if fname.lower().endswith(".json")
         and os.path.isfile(os.path.join(upload_dir, fname))
     }
-
-    # ── 封面: upload/categories/<id>.<图片> -> categories/<id>.avif (最长边 128px) ──
-    cover_src_dir = os.path.join(upload_dir, "categories")
-    if os.path.isdir(cover_src_dir):
-        cover_dst_dir = os.path.join(root, "categories")
-        for fname in sorted(f for f in os.listdir(cover_src_dir) if f):
-            name, ext = os.path.splitext(fname)
-            if ext.lower() not in ICON_SOURCE_EXTS:
-                print("忽略(封面仅支持 %s): %s" % ("/".join(ICON_SOURCE_EXTS), fname),
-                      file=sys.stderr)
-                continue
-            src = os.path.join(cover_src_dir, fname)
-            dst = os.path.join(cover_dst_dir, name + ICON_EXT)
-            print("cover %s -> %s" % (fname, os.path.relpath(dst, root)))
-            if dry_run:
-                print("  [dry-run] 转换为 AVIF")
-                continue
-            if Image is None:
-                print("  警告: 未安装 Pillow, 跳过图标转换: %s" % fname, file=sys.stderr)
-                continue
-            os.makedirs(cover_dst_dir, exist_ok=True)
-            try:
-                resized = convert_icon(src, dst)
-            except OSError:
-                print("  警告: 图片解析失败, 跳过: %s" % fname, file=sys.stderr)
-                continue
-            if resized:
-                print("  缩放至最长边 %dpx" % ICON_MAX_SIDE)
-            os.remove(src)
 
     # ── 第一遍: 移动原始 zip / 打包原始 nro、ovl / 安装清单 / 图标 (先于 json, 使对应检查准确) ──
     for fname in files:

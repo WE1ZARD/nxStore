@@ -5,7 +5,8 @@ name: Publish store (gen_manifest)
 #      - 自动拉取 github_url 托管包的最新 release；私有缓存中的 tag + asset id 都未变化才复用归档
 #      - changelog: true 的包把 release 更新内容同步到 packages/{name}/changelog.md
 #      - 处理 upload/ 里的 zip/json/图标 -> zips/ packages/ repo.json
-#   2. 产物有变化时提交回 master([skip ci] 防循环), 并触发壳仓库部署一次
+#   2. 产物有变化时提交回 master([skip ci] 防循环)
+#   3. 站点与 VPS 商店由 VPS 定时拉取本仓库自动更新, 不再需要部署 dispatch
 #
 # 触发:
 #   - push master   : upload/ 之类的 PR 合并后立即处理
@@ -89,12 +90,6 @@ jobs:
 
           echo "::error::Failed to publish after 3 attempts because $BRANCH kept advancing"
           exit 1
-
-      - name: Trigger shell deploy
-        if: (github.event_name == 'push' || steps.commit.outputs.changed == 'true') && env.DISPATCH_TOKEN != ''
-        env:
-          GH_TOKEN: ${{ secrets.DISPATCH_TOKEN }}
-        run: gh workflow run deploy.yml -R WE1ZARD/we1zard.github.io
 
       - name: Trigger Quark sync
         if: steps.commit.outputs.changed == 'true' && env.DISPATCH_TOKEN != ''

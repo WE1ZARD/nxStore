@@ -79,7 +79,7 @@ git add "upload/$NAME.zip" "upload/$NAME.json"
 git commit -m "Add $NAME from issue #$ISSUE"
 git push -u origin "$BRANCH"
 
-PR_URL="$(gh pr create --base main --head "$BRANCH" \
+PR_URL="$(gh pr create --base master --head "$BRANCH" \
   --title "Add $NAME (issue #$ISSUE)" \
   --body "From issue #$ISSUE. 合并后 publish workflow 会自动处理 upload/ 并更新商店。")"
 echo "PR: $PR_URL"
