@@ -3,16 +3,16 @@
   "root": "nxStore",
   "folders": {
     "AIO": {
-      "crc32": "03720aaf",
-      "size": 16710655,
-      "md5": "2ab0b282bc198ce7b9d0ee7f4d7c74da",
-      "uploaded_at": "2026-12-11T13:54:16"
+      "crc32": "cf796d82",
+      "size": 16712021,
+      "md5": "d1e061ab90a48b5c4459decdf505e924",
+      "uploaded_at": "2026-12-12T08:53:10"
     },
     "ANIMEX": {
-      "crc32": "4920d406",
-      "size": 15057887,
-      "md5": "33b02a276ad28296047317daec9763ef",
-      "uploaded_at": "2026-12-11T13:54:17"
+      "crc32": "18821bca",
+      "size": 15459806,
+      "md5": "e340c086d8362e3d9e91dcff7616f724",
+      "uploaded_at": "2026-12-12T08:53:17"
     },
     "Aurora": {
       "crc32": "32d30e3d",
@@ -237,10 +237,10 @@
       "uploaded_at": "2026-12-11T13:54:31"
     },
     "WIZBOX": {
-      "crc32": "e942ae09",
-      "size": 1416809,
-      "md5": "90d1a8873967a771d716be01565a7922",
-      "uploaded_at": "2026-12-11T13:54:31"
+      "crc32": "4b9b5c23",
+      "size": 1435618,
+      "md5": "84ccf1f2669759218816b2685c836931",
+      "uploaded_at": "2026-12-12T08:53:19"
     },
     "Warmboot-Extractor": {
       "crc32": "5a58a9af",
