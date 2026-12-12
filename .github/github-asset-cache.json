@@ -2,11 +2,11 @@
     "packages": {
         "AIO": {
             "version": "12.3.0",
-            "asset_id": 864183161
+            "asset_id": 865907410
         },
         "ANIMEX": {
-            "version": "2.0.6",
-            "asset_id": 863601265
+            "version": "2.0.7-beta.1",
+            "asset_id": 867992984
         },
         "Aurora": {
             "version": "12.3.7261",
@@ -121,8 +121,8 @@
             "asset_id": 853100436
         },
         "WIZBOX": {
-            "version": "2.6.1",
-            "asset_id": 794806967
+            "version": "2.6.2",
+            "asset_id": 868149867
         },
         "Warmboot-Extractor": {
             "version": "1.1.0",

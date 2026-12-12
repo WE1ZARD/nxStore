@@ -177,7 +177,7 @@
             "github_url": "https://github.com/WE1ZARD/Magic-Suite",
             "require_reboot": true,
             "disable_uninstall": true,
-            "crc32": "03720aaf",
+            "crc32": "cf796d82",
             "notify": "特斯拉快捷键 L+加号"
         },
         {
@@ -464,10 +464,10 @@
             "title": "WIZBOX",
             "description": "魔盒助手",
             "author": "WE1ZARD",
-            "version": "2.6.1",
+            "version": "2.6.2",
             "quark_url": "89dbf07ab371",
             "github_url": "https://github.com/WE1ZARD/WIZBOX",
-            "crc32": "e942ae09"
+            "crc32": "4b9b5c23"
         },
         {
             "name": "arcane",
@@ -692,9 +692,9 @@
             "title": "ANIMEX",
             "description": "多源在线动漫影视播放器",
             "author": "凉菜LINKO",
-            "version": "2.0.6",
+            "version": "2.0.7-beta.1",
             "quark_url": "9bd2508b1cd7",
-            "crc32": "4920d406",
+            "crc32": "d0e5f1da",
             "github_url": "https://github.com/cuijunhao20000307-web/-ANIMEX-Release"
         },
         {
