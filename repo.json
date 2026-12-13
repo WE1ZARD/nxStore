@@ -250,10 +250,10 @@
             "title": "akira",
             "description": "PS4 & 5 串流工具",
             "author": "xlanor",
-            "version": "1.0.9-rc.2",
+            "version": "1.0.9-rc.4",
             "quark_url": "c7d23162a993",
             "github_url": "https://github.com/xlanor/akira",
-            "crc32": "f9efeeb0"
+            "crc32": "f62967e6"
         },
         {
             "name": "dvr-patches",
@@ -692,9 +692,9 @@
             "title": "ANIMEX",
             "description": "多源在线动漫影视播放器",
             "author": "凉菜LINKO",
-            "version": "2.1.0-beta.9",
+            "version": "2.1.6",
             "quark_url": "9bd2508b1cd7",
-            "crc32": "25bb4f1b",
+            "crc32": "43676e85",
             "github_url": "https://github.com/cuijunhao20000307-web/-ANIMEX-Release"
         },
         {
@@ -841,9 +841,9 @@
             "title": "番茄冻小说",
             "description": "第三方番茄小说",
             "author": "雨天rain",
-            "version": "2.9.805",
+            "version": "2.9.843",
             "quark_url": "3cc606d6c6d4",
-            "crc32": "ba629eb6",
+            "crc32": "037cb766",
             "github_url": "https://github.com/zys123444444-dotcom/zys123444444-dotcom.github.io"
         },
         {
