@@ -133,8 +133,8 @@
             "asset_id": 659311843
         },
         "akira": {
-            "version": "1.0.9-rc.4",
-            "asset_id": 874308662
+            "version": "1.0.9",
+            "asset_id": 879289003
         },
         "arcane": {
             "version": "4.1.5",
@@ -157,12 +157,12 @@
             "asset_id": 558400183
         },
         "fanqiedong": {
-            "version": "2.9.843",
-            "asset_id": 874015235
+            "version": "2.9.846",
+            "asset_id": 880088118
         },
         "hongguodong": {
-            "version": "2.4.313",
-            "asset_id": 878779576
+            "version": "2.4.319",
+            "asset_id": 881869136
         },
         "mangadex-reader": {
             "version": "1.0.4",

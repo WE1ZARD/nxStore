@@ -250,10 +250,10 @@
             "title": "akira",
             "description": "PS4 & 5 串流工具",
             "author": "xlanor",
-            "version": "1.0.9-rc.4",
+            "version": "1.0.9",
             "quark_url": "c7d23162a993",
             "github_url": "https://github.com/xlanor/akira",
-            "crc32": "f62967e6"
+            "crc32": "cd413bcc"
         },
         {
             "name": "dvr-patches",
@@ -830,9 +830,9 @@
             "title": "红果冻",
             "description": "第三方红果短剧",
             "author": "雨天rain",
-            "version": "2.4.313",
+            "version": "2.4.319",
             "quark_url": "5d28e1334c4d",
-            "crc32": "1ad96e8f",
+            "crc32": "8ef4d641",
             "github_url": "https://github.com/zys123444444-dotcom/zys123444444-dotcom.github.io"
         },
         {
@@ -841,9 +841,9 @@
             "title": "番茄冻小说",
             "description": "第三方番茄小说",
             "author": "雨天rain",
-            "version": "2.9.843",
+            "version": "2.9.846",
             "quark_url": "3cc606d6c6d4",
-            "crc32": "037cb766",
+            "crc32": "a8404eb2",
             "github_url": "https://github.com/zys123444444-dotcom/zys123444444-dotcom.github.io"
         },
         {
