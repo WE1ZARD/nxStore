@@ -285,10 +285,10 @@
             "title": "Breeze",
             "description": "金手指制作工具",
             "author": "tomvita",
-            "version": "beta129.06",
+            "version": "beta129.08",
             "quark_url": "4a5b747c5df3",
             "github_url": "https://github.com/tomvita/Breeze-Beta",
-            "crc32": "0c2217de"
+            "crc32": "a55cdc02"
         },
         {
             "name": "MissionControl",
@@ -830,9 +830,9 @@
             "title": "红果冻",
             "description": "第三方红果短剧",
             "author": "雨天rain",
-            "version": "2.4.322",
+            "version": "2.4.323",
             "quark_url": "5d28e1334c4d",
-            "crc32": "cad3ba35",
+            "crc32": "db27f0d5",
             "github_url": "https://github.com/zys123444444-dotcom/zys123444444-dotcom.github.io"
         },
         {
@@ -841,9 +841,9 @@
             "title": "番茄冻小说",
             "description": "第三方番茄小说",
             "author": "雨天rain",
-            "version": "2.9.846",
+            "version": "2.9.860",
             "quark_url": "3cc606d6c6d4",
-            "crc32": "a8404eb2",
+            "crc32": "7fe7a75b",
             "github_url": "https://github.com/zys123444444-dotcom/zys123444444-dotcom.github.io"
         },
         {
