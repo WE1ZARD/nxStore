@@ -10,7 +10,8 @@
             "quark_url": "cba06576da2c",
             "crc32": "57c0f934",
             "github_url": "https://github.com/Lightos1/sys-env",
-            "notify": "要求重启生效"
+            "notify": "要求重启生效",
+            "hasIcon": false
         },
         {
             "name": "ldn_mitm",
@@ -21,7 +22,8 @@
             "version": "1.24.5",
             "quark_url": "4f3a417c83a2",
             "crc32": "03998c06",
-            "notify": "不支持23系统, 要求重启生效, \n查看联机教程\nwww.tomodachilife.cn/?page=game-online"
+            "notify": "不支持23系统, 要求重启生效, \n查看联机教程\nwww.tomodachilife.cn/?page=game-online",
+            "hasIcon": false
         },
         {
             "name": "sphaira",
@@ -32,7 +34,8 @@
             "version": "2.1.4",
             "quark_url": "6d9c88193498",
             "github_url": "https://github.com/WE1ZARD/sphaira",
-            "crc32": "f99357af"
+            "crc32": "f99357af",
+            "hasIcon": true
         },
         {
             "name": "SaltyNX",
@@ -44,7 +47,8 @@
             "quark_url": "45e8ffa0f1f2",
             "github_url": "https://github.com/we1zard/SaltyNX",
             "crc32": "1b7ff853",
-            "notify": "要求重启生效"
+            "notify": "要求重启生效",
+            "hasIcon": false
         },
         {
             "name": "FPSLocker",
@@ -55,7 +59,8 @@
             "version": "3.5.1",
             "quark_url": "1a70acdeb22e",
             "github_url": "https://github.com/WE1ZARD/FPSLocker",
-            "crc32": "a5aef97f"
+            "crc32": "a5aef97f",
+            "hasIcon": false
         },
         {
             "name": "MasterVolume",
@@ -66,7 +71,8 @@
             "version": "1.2.5",
             "quark_url": "61647847ac4b",
             "github_url": "https://github.com/WE1ZARD/MasterVolume",
-            "crc32": "ddbc2bb8"
+            "crc32": "ddbc2bb8",
+            "hasIcon": true
         },
         {
             "name": "ReShade",
@@ -77,7 +83,8 @@
             "version": "1.2.3",
             "quark_url": "ee7f691fa075",
             "github_url": "https://github.com/WE1ZARD/ReShade",
-            "crc32": "94623b64"
+            "crc32": "94623b64",
+            "hasIcon": false
         },
         {
             "name": "autoSAVE",
@@ -88,7 +95,8 @@
             "version": "1.1.2",
             "quark_url": "c62ba5cf2de4",
             "github_url": "https://github.com/WE1ZARD/autoSAVE",
-            "crc32": "05ca0ac3"
+            "crc32": "05ca0ac3",
+            "hasIcon": true
         },
         {
             "name": "KeyX",
@@ -99,7 +107,8 @@
             "version": "1.5.8",
             "quark_url": "527ae413dc6c",
             "crc32": "38a23ce8",
-            "github_url": "https://github.com/TOM-BadEN/KeyX"
+            "github_url": "https://github.com/TOM-BadEN/KeyX",
+            "hasIcon": false
         },
         {
             "name": "PNGShot",
@@ -110,7 +119,8 @@
             "version": "2.6.1",
             "quark_url": "73b8fe2d4a43",
             "crc32": "0439e3f8",
-            "notify": "要求重启生效"
+            "notify": "要求重启生效",
+            "hasIcon": true
         },
         {
             "name": "ReverseNX-RT",
@@ -121,7 +131,8 @@
             "version": "2.2.8",
             "quark_url": "847fac9cd647",
             "github_url": "https://github.com/WE1ZARD/ReverseNX-RT",
-            "crc32": "eaaa02de"
+            "crc32": "eaaa02de",
+            "hasIcon": true
         },
         {
             "name": "SaltyNX-Patches",
@@ -131,7 +142,8 @@
             "author": "masagrator",
             "version": "1.9.1",
             "quark_url": "2210f562e3f8",
-            "crc32": "656b4e35"
+            "crc32": "656b4e35",
+            "hasIcon": false
         },
         {
             "name": "ftpsrv",
@@ -141,7 +153,8 @@
             "author": "ITotalJustice",
             "version": "1.3.0",
             "quark_url": "38610ba86648",
-            "crc32": "d42c5980"
+            "crc32": "d42c5980",
+            "hasIcon": true
         },
         {
             "name": "sys-dock",
@@ -151,7 +164,8 @@
             "author": "masagrator",
             "version": "1.0.2",
             "quark_url": "972db4652c79",
-            "crc32": "38388d6c"
+            "crc32": "38388d6c",
+            "hasIcon": false
         },
         {
             "name": "sys-ticon",
@@ -163,7 +177,8 @@
             "quark_url": "b8c996da52a6",
             "crc32": "8c299f9e",
             "notify": "要求重启生效",
-            "github_url": "https://github.com/masagrator/sys-ticon"
+            "github_url": "https://github.com/masagrator/sys-ticon",
+            "hasIcon": false
         },
         {
             "name": "AIO",
@@ -178,7 +193,8 @@
             "require_reboot": true,
             "disable_uninstall": true,
             "crc32": "d2a93eb0",
-            "notify": "特斯拉快捷键 L+加号"
+            "notify": "特斯拉快捷键 L+加号",
+            "hasIcon": true
         },
         {
             "name": "fw1810",
@@ -192,7 +208,8 @@
             "uninstall_dir": "/Firmware.18.1.0",
             "subcategory": "firmware",
             "subcategory_cn": "系统固件",
-            "notify": "下载后, \n须使用 Daybreak 进行升降级"
+            "notify": "下载后, \n须使用 Daybreak 进行升降级",
+            "hasIcon": false
         },
         {
             "name": "fw1901",
@@ -206,7 +223,8 @@
             "uninstall_dir": "/Firmware.19.0.1",
             "subcategory": "firmware",
             "subcategory_cn": "系统固件",
-            "notify": "下载后, \n须使用 Daybreak 进行升降级"
+            "notify": "下载后, \n须使用 Daybreak 进行升降级",
+            "hasIcon": false
         },
         {
             "name": "modchip-toolbox",
@@ -219,7 +237,8 @@
             "subcategory": "payloads",
             "subcategory_cn": "负载工具",
             "github_url": "https://github.com/DefenderOfHyrule/modchip-toolbox",
-            "crc32": "405444e3"
+            "crc32": "405444e3",
+            "hasIcon": true
         },
         {
             "name": "picofly_fw",
@@ -231,7 +250,8 @@
             "quark_url": "13480562fe7f",
             "subcategory": "payloads",
             "subcategory_cn": "负载工具",
-            "crc32": "4b409e6d"
+            "crc32": "4b409e6d",
+            "hasIcon": true
         },
         {
             "name": "JKSV",
@@ -242,7 +262,8 @@
             "version": "2026.09.11",
             "quark_url": "6ddfec2ee94e",
             "github_url": "https://github.com/WE1ZARD/JKSV",
-            "crc32": "f533135d"
+            "crc32": "f533135d",
+            "hasIcon": true
         },
         {
             "name": "akira",
@@ -253,7 +274,8 @@
             "version": "1.0.9",
             "quark_url": "c7d23162a993",
             "github_url": "https://github.com/xlanor/akira",
-            "crc32": "cd413bcc"
+            "crc32": "cd413bcc",
+            "hasIcon": true
         },
         {
             "name": "dvr-patches",
@@ -264,7 +286,8 @@
             "version": "fw-23.0.1",
             "quark_url": "50e8d6f7503d",
             "github_url": "https://github.com/exelix11/dvr-patches",
-            "crc32": "99936479"
+            "crc32": "99936479",
+            "hasIcon": true
         },
         {
             "name": "Lockpick_RCM",
@@ -277,7 +300,8 @@
             "version": "2.0.1.0",
             "quark_url": "b85355a0e94b",
             "github_url": "https://github.com/WE1ZARD/Lockpick_RCM",
-            "crc32": "38b14c04"
+            "crc32": "38b14c04",
+            "hasIcon": true
         },
         {
             "name": "Breeze",
@@ -288,7 +312,8 @@
             "version": "beta129.08",
             "quark_url": "4a5b747c5df3",
             "github_url": "https://github.com/tomvita/Breeze-Beta",
-            "crc32": "a55cdc02"
+            "crc32": "a55cdc02",
+            "hasIcon": true
         },
         {
             "name": "MissionControl",
@@ -300,7 +325,8 @@
             "quark_url": "14625112ea99",
             "github_url": "https://github.com/ndeadly/MissionControl",
             "crc32": "a016e03e",
-            "notify": "要求重启生效, \n手柄重置后, 再蓝牙匹配"
+            "notify": "要求重启生效, \n手柄重置后, 再蓝牙匹配",
+            "hasIcon": true
         },
         {
             "name": "emuiibo",
@@ -312,7 +338,8 @@
             "quark_url": "f180d3aa5d25",
             "crc32": "a5029de6",
             "subcategory": "emuiibo",
-            "subcategory_cn": "虚拟手办"
+            "subcategory_cn": "虚拟手办",
+            "hasIcon": true
         },
         {
             "name": "DBI_CN",
@@ -324,7 +351,8 @@
             "author": "时鹏亮",
             "version": "898",
             "quark_url": "0eea899a9232",
-            "crc32": "761388c2"
+            "crc32": "761388c2",
+            "hasIcon": true
         },
         {
             "name": "SDK18",
@@ -338,7 +366,8 @@
             "quark_url": "d51d6d6eb6d2",
             "custom_dir": "/",
             "uninstall_dir": "/switch/DBI/dumps/SDK",
-            "notify": "仅支持未实际使用高版本 SDK 功能的游戏"
+            "notify": "仅支持未实际使用高版本 SDK 功能的游戏",
+            "hasIcon": false
         },
         {
             "name": "SDK19",
@@ -352,7 +381,8 @@
             "quark_url": "916b6ab740e7",
             "custom_dir": "/",
             "uninstall_dir": "/switch/DBI/dumps/SDK",
-            "notify": "仅支持未实际使用高版本 SDK 功能的游戏"
+            "notify": "仅支持未实际使用高版本 SDK 功能的游戏",
+            "hasIcon": false
         },
         {
             "name": "Fizeau",
@@ -364,7 +394,8 @@
             "quark_url": "f9343653a045",
             "github_url": "https://github.com/WE1ZARD/Fizeau",
             "crc32": "e5366fd9",
-            "notify": "要求重启生效"
+            "notify": "要求重启生效",
+            "hasIcon": true
         },
         {
             "name": "switchfin",
@@ -375,7 +406,8 @@
             "version": "0.9.3",
             "quark_url": "25054351f6b6",
             "github_url": "https://github.com/dragonflylee/switchfin/releases/download/0.9.3/Switchfin.nro",
-            "crc32": "57337857"
+            "crc32": "57337857",
+            "hasIcon": true
         },
         {
             "name": "sys-con",
@@ -387,7 +419,8 @@
             "quark_url": "71e0b8d5aaf3",
             "github_url": "https://github.com/o0Zz/sys-con",
             "crc32": "76053cfe",
-            "notify": "要求重启生效"
+            "notify": "要求重启生效",
+            "hasIcon": true
         },
         {
             "name": "Aurora",
@@ -398,7 +431,8 @@
             "version": "12.3.7261",
             "quark_url": "3b4b63676d26",
             "github_url": "https://github.com/WE1ZARD/Aurora",
-            "crc32": "32d30e3d"
+            "crc32": "32d30e3d",
+            "hasIcon": false
         },
         {
             "name": "EdiZon_offline",
@@ -411,7 +445,8 @@
             "version": "1.3.0",
             "quark_url": "fa76e8d5d720",
             "github_url": "https://github.com/WE1ZARD/EdiZon-Overlay",
-            "crc32": "f7cb4fbd"
+            "crc32": "f7cb4fbd",
+            "hasIcon": true
         },
         {
             "name": "EdiZon_online",
@@ -423,7 +458,8 @@
             "author": "星落尘降",
             "version": "2.3.1",
             "quark_url": "aeb7a317136e",
-            "crc32": "b716303e"
+            "crc32": "b716303e",
+            "hasIcon": true
         },
         {
             "name": "Settings",
@@ -434,7 +470,8 @@
             "version": "3.6.1",
             "quark_url": "74be93c20848",
             "crc32": "d16c4037",
-            "github_url": "https://github.com/WE1ZARD/Settings"
+            "github_url": "https://github.com/WE1ZARD/Settings",
+            "hasIcon": false
         },
         {
             "name": "Status-Monitor-Overlay",
@@ -445,7 +482,8 @@
             "version": "1.7.7",
             "quark_url": "c39934e7f6bf",
             "github_url": "https://github.com/WE1ZARD/Status-Monitor-Overlay",
-            "crc32": "b083194e"
+            "crc32": "b083194e",
+            "hasIcon": false
         },
         {
             "name": "battery_desync_fix_nx",
@@ -456,7 +494,8 @@
             "version": "1.5.1",
             "quark_url": "4a8a0784eb1c",
             "github_url": "https://github.com/CTCaer/battery_desync_fix_nx",
-            "crc32": "4ff9b772"
+            "crc32": "4ff9b772",
+            "hasIcon": true
         },
         {
             "name": "WIZBOX",
@@ -467,7 +506,8 @@
             "version": "3.0.0",
             "quark_url": "89dbf07ab371",
             "github_url": "https://github.com/WE1ZARD/WIZBOX",
-            "crc32": "a690997f"
+            "crc32": "a690997f",
+            "hasIcon": true
         },
         {
             "name": "arcane",
@@ -478,7 +518,8 @@
             "version": "4.1.5",
             "quark_url": "a0a30ba2e56f",
             "crc32": "886951e0",
-            "github_url": "https://github.com/WE1ZARD/arcane"
+            "github_url": "https://github.com/WE1ZARD/arcane",
+            "hasIcon": false
         },
         {
             "name": "sys-clk",
@@ -489,7 +530,8 @@
             "version": "3.5.1",
             "quark_url": "008664d6fc3f",
             "crc32": "b331f8d7",
-            "github_url": "https://github.com/WE1ZARD/sys-clk"
+            "github_url": "https://github.com/WE1ZARD/sys-clk",
+            "hasIcon": true
         },
         {
             "name": "NX-FanControl",
@@ -501,7 +543,8 @@
             "quark_url": "3a5b71e5dff5",
             "crc32": "93167b43",
             "github_url": "https://github.com/WE1ZARD/NX-FanControl",
-            "notify": "要求重启生效"
+            "notify": "要求重启生效",
+            "hasIcon": true
         },
         {
             "name": "emuiibo_db",
@@ -514,7 +557,8 @@
             "version": "20260921",
             "quark_url": "40e62cd04a1a",
             "custom_dir": "/",
-            "uninstall_dir": "/emuiibo/amiibo"
+            "uninstall_dir": "/emuiibo/amiibo",
+            "hasIcon": true
         },
         {
             "name": "sys-tune",
@@ -525,7 +569,8 @@
             "version": "2.1.0+r5",
             "quark_url": "f71ee36f6169",
             "crc32": "29531e3a",
-            "github_url": "https://github.com/we1zard/sys-tune"
+            "github_url": "https://github.com/we1zard/sys-tune",
+            "hasIcon": true
         },
         {
             "name": "Warmboot-Extractor",
@@ -538,7 +583,8 @@
             "version": "1.1.0",
             "quark_url": "1a60d5582a2f",
             "crc32": "5a58a9af",
-            "github_url": "https://github.com/sthetix/Warmboot-Extractor"
+            "github_url": "https://github.com/sthetix/Warmboot-Extractor",
+            "hasIcon": true
         },
         {
             "name": "DowngradeFixer",
@@ -551,7 +597,8 @@
             "version": "1.0.1",
             "quark_url": "d21f9f2f5ac3",
             "crc32": "ef77604d",
-            "github_url": "https://github.com/sthetix/DowngradeFixer"
+            "github_url": "https://github.com/sthetix/DowngradeFixer",
+            "hasIcon": true
         },
         {
             "name": "nyx-icon-en",
@@ -563,7 +610,8 @@
             "author": "WE1ZARD",
             "version": "1.0.0",
             "quark_url": "156d58d77eda",
-            "crc32": "cc0b62ae"
+            "crc32": "cc0b62ae",
+            "hasIcon": true
         },
         {
             "name": "nyx-icon-zh",
@@ -575,7 +623,8 @@
             "author": "WE1ZARD",
             "version": "1.0.0",
             "quark_url": "c5dd7debf75e",
-            "crc32": "d8c34374"
+            "crc32": "d8c34374",
+            "hasIcon": true
         },
         {
             "name": "GBAStation",
@@ -586,7 +635,8 @@
             "version": "0.3.15",
             "quark_url": "0dfbc3f5c711",
             "crc32": "76710da2",
-            "github_url": "https://github.com/beiklive/GBAStation"
+            "github_url": "https://github.com/beiklive/GBAStation",
+            "hasIcon": true
         },
         {
             "name": "NX-Cast",
@@ -597,7 +647,8 @@
             "version": "0.3.3",
             "quark_url": "23a730d2b502",
             "crc32": "2830e1a9",
-            "github_url": "https://github.com/Ode1l/NX-Cast"
+            "github_url": "https://github.com/Ode1l/NX-Cast",
+            "hasIcon": true
         },
         {
             "name": "BT_save_editor",
@@ -608,7 +659,8 @@
             "version": "1.0.2",
             "quark_url": "48f9ea32e94c",
             "crc32": "9cf4a3cb",
-            "app_url": "https://download.nswiki.cn/gayking/store/zips/BT_save_editor.zip"
+            "app_url": "https://download.nswiki.cn/gayking/store/zips/BT_save_editor.zip",
+            "hasIcon": true
         },
         {
             "name": "HKSaveAnalysis",
@@ -619,7 +671,8 @@
             "version": "1.0.0",
             "quark_url": "3581ea29ba42",
             "crc32": "b4340a2b",
-            "app_url": "https://download.nswiki.cn/gayking/store/zips/HKSaveAnalysis.zip"
+            "app_url": "https://download.nswiki.cn/gayking/store/zips/HKSaveAnalysis.zip",
+            "hasIcon": true
         },
         {
             "name": "PKSE",
@@ -630,7 +683,8 @@
             "version": "1.1.3",
             "quark_url": "37dda5a8c8ba",
             "custom_dir": "/",
-            "uninstall_dir": "/switch/PKSE.nro"
+            "uninstall_dir": "/switch/PKSE.nro",
+            "hasIcon": true
         },
         {
             "name": "ThemezerNX",
@@ -641,7 +695,8 @@
             "version": "3.0.2",
             "quark_url": "54fdef2dfcca",
             "crc32": "d9ec282e",
-            "app_url": "https://download.nswiki.cn/gayking/store/zips/ThemezerNX.zip"
+            "app_url": "https://download.nswiki.cn/gayking/store/zips/ThemezerNX.zip",
+            "hasIcon": true
         },
         {
             "name": "TomoToolNX",
@@ -652,7 +707,8 @@
             "version": "1.3.10",
             "quark_url": "9054242bc0fa",
             "crc32": "7eba321c",
-            "app_url": "https://download.nswiki.cn/gayking/store/zips/TomoToolNX.zip"
+            "app_url": "https://download.nswiki.cn/gayking/store/zips/TomoToolNX.zip",
+            "hasIcon": true
         },
         {
             "name": "TotKUnexplored",
@@ -663,7 +719,8 @@
             "version": "1.0.4",
             "quark_url": "68a81235e067",
             "crc32": "b567c225",
-            "app_url": "https://download.nswiki.cn/gayking/store/zips/TotKUnexplored.zip"
+            "app_url": "https://download.nswiki.cn/gayking/store/zips/TotKUnexplored.zip",
+            "hasIcon": true
         },
         {
             "name": "ovl-record",
@@ -674,7 +731,8 @@
             "version": "1.0.0",
             "quark_url": "b00778225bfe",
             "crc32": "afedd9a3",
-            "app_url": "https://download.nswiki.cn/gayking/store/zips/ovl-record.zip"
+            "app_url": "https://download.nswiki.cn/gayking/store/zips/ovl-record.zip",
+            "hasIcon": false
         },
         {
             "name": "wiliwili",
@@ -684,7 +742,8 @@
             "author": "xfangfang",
             "version": "1.6.1",
             "quark_url": "98c0b669362c",
-            "crc32": "1d3e6232"
+            "crc32": "1d3e6232",
+            "hasIcon": true
         },
         {
             "name": "ANIMEX",
@@ -695,7 +754,8 @@
             "version": "2.1.6",
             "quark_url": "9bd2508b1cd7",
             "crc32": "43676e85",
-            "github_url": "https://github.com/cuijunhao20000307-web/-ANIMEX-Release"
+            "github_url": "https://github.com/cuijunhao20000307-web/-ANIMEX-Release",
+            "hasIcon": true
         },
         {
             "name": "Moonlight",
@@ -706,7 +766,8 @@
             "version": "1.5.0",
             "quark_url": "4ce9051d63f3",
             "crc32": "48606cfd",
-            "app_url": "https://download.nswiki.cn/gayking/store/zips/Moonlight-Switch.zip"
+            "app_url": "https://download.nswiki.cn/gayking/store/zips/Moonlight-Switch.zip",
+            "hasIcon": true
         },
         {
             "name": "equalizer",
@@ -717,7 +778,8 @@
             "version": "1.0.0",
             "quark_url": "00a35686c83b",
             "crc32": "c402b450",
-            "github_url": "https://github.com/souldbminerr/the-great-equalizer"
+            "github_url": "https://github.com/souldbminerr/the-great-equalizer",
+            "hasIcon": false
         },
         {
             "name": "fw2301",
@@ -731,7 +793,8 @@
             "quark_url": "587fc62fe8a9",
             "custom_dir": "/Firmware.23.0.1",
             "uninstall_dir": "/Firmware.23.0.1",
-            "notify": "下载后, \n须使用 Daybreak 进行升降级"
+            "notify": "下载后, \n须使用 Daybreak 进行升降级",
+            "hasIcon": false
         },
         {
             "name": "Vita3K-nx",
@@ -742,7 +805,8 @@
             "version": "1.5.2",
             "quark_url": "4076b5b79dfe",
             "crc32": "b834b833",
-            "github_url": "https://github.com/NaGaa95/Vita3K-nx"
+            "github_url": "https://github.com/NaGaa95/Vita3K-nx",
+            "hasIcon": true
         },
         {
             "name": "CommonProblemResolver",
@@ -755,7 +819,8 @@
             "version": "0.3.4",
             "quark_url": "39faaf76f0b5",
             "crc32": "422da61f",
-            "github_url": "https://github.com/zdm65477730/CommonProblemResolver"
+            "github_url": "https://github.com/zdm65477730/CommonProblemResolver",
+            "hasIcon": false
         },
         {
             "name": "switch-frame-tap",
@@ -766,7 +831,8 @@
             "version": "0.7.27-beta3",
             "quark_url": "1c721ff06351",
             "crc32": "a0ac8d01",
-            "github_url": "https://github.com/TomasUribe/switch-frame-tap"
+            "github_url": "https://github.com/TomasUribe/switch-frame-tap",
+            "hasIcon": true
         },
         {
             "name": "SwitchTVBox",
@@ -777,7 +843,8 @@
             "version": "1.0.42",
             "quark_url": "d9e825656ad8",
             "crc32": "fdf41118",
-            "github_url": "https://github.com/lGuann/SwitchTVBox"
+            "github_url": "https://github.com/lGuann/SwitchTVBox",
+            "hasIcon": true
         },
         {
             "name": "NSteamLink",
@@ -788,7 +855,8 @@
             "version": "0.7.3",
             "quark_url": "2f7f888a59d5",
             "crc32": "eaa99e27",
-            "github_url": "https://github.com/kxn/nsteamlink"
+            "github_url": "https://github.com/kxn/nsteamlink",
+            "hasIcon": true
         },
         {
             "name": "TOMOD",
@@ -798,7 +866,8 @@
             "author": "TOM",
             "version": "4.4.3",
             "quark_url": "82a442b0b098",
-            "crc32": "5d50e94b"
+            "crc32": "5d50e94b",
+            "hasIcon": true
         },
         {
             "name": "Loopy",
@@ -810,7 +879,8 @@
             "quark_url": "826e2a71d96c",
             "crc32": "d04f775b",
             "github_url": "https://github.com/lGuann/Loopy",
-            "notify": "歌单列表需额外安装补丁否则为空，请自行前往开发者Q群获取"
+            "notify": "歌单列表需额外安装补丁否则为空，请自行前往开发者Q群获取",
+            "hasIcon": true
         },
         {
             "name": "MissionControl-Patches",
@@ -822,7 +892,8 @@
             "quark_url": "84481c40c6f5",
             "crc32": "a0140e47",
             "github_url": "https://github.com/ndeadly/mc_exefs_patches",
-            "notify": "要求重启生效, \n手柄重置后, 再蓝牙匹配"
+            "notify": "要求重启生效, \n手柄重置后, 再蓝牙匹配",
+            "hasIcon": false
         },
         {
             "name": "hongguodong",
@@ -833,7 +904,8 @@
             "version": "2.4.327",
             "quark_url": "5d28e1334c4d",
             "crc32": "84aca0c3",
-            "github_url": "https://github.com/zys123444444-dotcom/zys123444444-dotcom.github.io"
+            "github_url": "https://github.com/zys123444444-dotcom/zys123444444-dotcom.github.io",
+            "hasIcon": true
         },
         {
             "name": "fanqiedong",
@@ -844,7 +916,8 @@
             "version": "2.9.873",
             "quark_url": "3cc606d6c6d4",
             "crc32": "9c3351dc",
-            "github_url": "https://github.com/zys123444444-dotcom/zys123444444-dotcom.github.io"
+            "github_url": "https://github.com/zys123444444-dotcom/zys123444444-dotcom.github.io",
+            "hasIcon": true
         },
         {
             "name": "fw2350",
@@ -858,7 +931,8 @@
             "quark_url": "856c84ed9dfc",
             "custom_dir": "/Firmware.23.5.0",
             "uninstall_dir": "/Firmware.23.5.0",
-            "notify": "下载后, \n须使用 Daybreak 进行升降级"
+            "notify": "下载后, \n须使用 Daybreak 进行升降级",
+            "hasIcon": false
         },
         {
             "name": "savehere",
@@ -870,7 +944,8 @@
             "quark_url": "53b2393f2270",
             "github_url": "https://github.com/lGuann/savehere",
             "notify": "注册绑定账号需要扫码加入qq群,发送验证信息",
-            "version": "1.0"
+            "version": "1.0",
+            "hasIcon": true
         },
         {
             "name": "KomaNX",
@@ -881,7 +956,8 @@
             "crc32": "feef2067",
             "quark_url": "74561302c237",
             "github_url": "https://github.com/adou71007-stack/KomaNX",
-            "version": "2.0.0"
+            "version": "2.0.0",
+            "hasIcon": true
         },
         {
             "name": "KomaNX-lib",
@@ -892,7 +968,8 @@
             "version": "1.0.0",
             "quark_url": "de2b8c8c6497",
             "custom_dir": "/switch/KomaNX/sources",
-            "uninstall_dir": "/switch/KomaNX/sources"
+            "uninstall_dir": "/switch/KomaNX/sources",
+            "hasIcon": false
         },
         {
             "name": "fw2360",
@@ -906,7 +983,8 @@
             "quark_url": "e1362f3d3521",
             "custom_dir": "/Firmware.23.6.0",
             "uninstall_dir": "/Firmware.23.6.0",
-            "notify": "下载后, \n须使用 Daybreak 进行升降级"
+            "notify": "下载后, \n须使用 Daybreak 进行升降级",
+            "hasIcon": false
         }
     ]
 }

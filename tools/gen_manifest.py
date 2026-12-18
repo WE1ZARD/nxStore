@@ -26,7 +26,7 @@ except ImportError:
 ENTRY_FIELDS = ("category", "subcategory", "subcategory_cn", "title", "description",
                 "author", "version", "crc32", "quark_url", "github_url",
                 "app_url", "custom_dir", "uninstall_dir", "check_init", "require_reboot",
-                "disable_uninstall", "notify")
+                "disable_uninstall", "notify", "hasIcon")
 
 # 这些字段为空时不写入 repo.json
 OPTIONAL_FIELDS = ("subcategory", "subcategory_cn", "quark_url", "github_url",
@@ -96,6 +96,28 @@ def has_install_payload(root: str, name: str) -> bool:
             if os.path.isfile(os.path.join(d, name + ext)):
                 return True
     return False
+
+
+def package_has_icon(root: str, name: str) -> bool:
+    """packages/{name}/icon{ICON_EXT} 是否存在."""
+    return os.path.isfile(os.path.join(root, "packages", name, "icon" + ICON_EXT))
+
+
+def reconcile_has_icon(root: str, entries) -> bool:
+    """校正所有条目的 hasIcon, 覆盖没有 upload json 的条目."""
+    repo_changed = False
+    for entry in entries:
+        if not isinstance(entry, dict):
+            continue
+        name = entry.get("name")
+        if not name:
+            continue
+        has_icon = package_has_icon(root, name)
+        if entry.get("hasIcon") is not has_icon:
+            entry["hasIcon"] = has_icon
+            repo_changed = True
+            print("repo.json: 更新条目 %s (hasIcon=%s)" % (name, str(has_icon).lower()))
+    return repo_changed
 
 
 def externally_hosted(data) -> bool:
@@ -1766,6 +1788,8 @@ def process_upload(root: str, dry_run: bool):
                 return None if isinstance(v, bool) or v is None else str(v)
             if k == "crc32":
                 return zip_crc32
+            if k == "hasIcon":
+                return package_has_icon(root, name)
             return data.get(k)
 
         existing = next((e for e in entries if e.get("name") == name), None)
@@ -1801,6 +1825,9 @@ def process_upload(root: str, dry_run: bool):
             if changed_keys:
                 repo_changed = True
                 print("repo.json: 更新条目 %s (%s)" % (name, ", ".join(changed_keys)))
+
+    if reconcile_has_icon(root, entries):
+        repo_changed = True
 
     if repo_changed and not dry_run:
         tmp = repo_json_path + ".tmp"
