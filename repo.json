@@ -464,10 +464,10 @@
             "title": "WIZBOX",
             "description": "魔盒助手",
             "author": "WE1ZARD",
-            "version": "2.6.3",
+            "version": "3.0.0",
             "quark_url": "89dbf07ab371",
             "github_url": "https://github.com/WE1ZARD/WIZBOX",
-            "crc32": "c7bab8af"
+            "crc32": "a690997f"
         },
         {
             "name": "arcane",
@@ -830,9 +830,9 @@
             "title": "红果冻",
             "description": "第三方红果短剧",
             "author": "雨天rain",
-            "version": "2.4.326",
+            "version": "2.4.327",
             "quark_url": "5d28e1334c4d",
-            "crc32": "1d6005e3",
+            "crc32": "84aca0c3",
             "github_url": "https://github.com/zys123444444-dotcom/zys123444444-dotcom.github.io"
         },
         {
@@ -841,9 +841,9 @@
             "title": "番茄冻小说",
             "description": "第三方番茄小说",
             "author": "雨天rain",
-            "version": "2.9.872",
+            "version": "2.9.873",
             "quark_url": "3cc606d6c6d4",
-            "crc32": "5300636c",
+            "crc32": "9c3351dc",
             "github_url": "https://github.com/zys123444444-dotcom/zys123444444-dotcom.github.io"
         },
         {

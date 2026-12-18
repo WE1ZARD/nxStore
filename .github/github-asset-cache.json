@@ -121,8 +121,8 @@
             "asset_id": 898512154
         },
         "WIZBOX": {
-            "version": "2.6.3",
-            "asset_id": 895225294
+            "version": "3.0.0",
+            "asset_id": 900222705
         },
         "Warmboot-Extractor": {
             "version": "1.1.0",
@@ -157,12 +157,12 @@
             "asset_id": 558400183
         },
         "fanqiedong": {
-            "version": "2.9.872",
-            "asset_id": 897415595
+            "version": "2.9.873",
+            "asset_id": 899607127
         },
         "hongguodong": {
-            "version": "2.4.326",
-            "asset_id": 897990247
+            "version": "2.4.327",
+            "asset_id": 899204345
         },
         "mangadex-reader": {
             "version": "1.0.4",
