@@ -81,8 +81,8 @@
             "asset_id": 672630208
         },
         "NX-Cast": {
-            "version": "continuous",
-            "asset_id": 623825471
+            "version": "0.3.3",
+            "asset_id": 898423787
         },
         "NX-FanControl": {
             "version": "1.1.2",
@@ -117,8 +117,8 @@
             "asset_id": 650146286
         },
         "Vita3K-nx": {
-            "version": "1.5.1",
-            "asset_id": 853100436
+            "version": "1.5.2",
+            "asset_id": 898512154
         },
         "WIZBOX": {
             "version": "2.6.3",

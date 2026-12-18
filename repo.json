@@ -594,9 +594,9 @@
             "title": "NX-Cast",
             "description": "在线 IPTV",
             "author": "Ode1l",
-            "version": "continuous",
+            "version": "0.3.3",
             "quark_url": "23a730d2b502",
-            "crc32": "a94b480f",
+            "crc32": "2830e1a9",
             "github_url": "https://github.com/Ode1l/NX-Cast"
         },
         {
@@ -739,9 +739,9 @@
             "title": "Vita3K",
             "description": "PSV 模拟器",
             "author": "NaGaa95",
-            "version": "1.5.1",
+            "version": "1.5.2",
             "quark_url": "4076b5b79dfe",
-            "crc32": "7cfd375e",
+            "crc32": "b834b833",
             "github_url": "https://github.com/NaGaa95/Vita3K-nx"
         },
         {
