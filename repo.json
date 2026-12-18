@@ -723,18 +723,6 @@
             "hasIcon": true
         },
         {
-            "name": "ovl-record",
-            "category": "ovl",
-            "title": "ovl-record",
-            "description": "屏幕录屏",
-            "author": "Hahappify",
-            "version": "1.0.0",
-            "quark_url": "b00778225bfe",
-            "crc32": "afedd9a3",
-            "app_url": "https://download.nswiki.cn/gayking/store/zips/ovl-record.zip",
-            "hasIcon": false
-        },
-        {
             "name": "wiliwili",
             "category": "nro",
             "title": "wiliwili",

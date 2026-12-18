@@ -402,16 +402,6 @@
       "created_at": "2026-12-11T13:57:38",
       "updated_at": "2026-12-11T13:57:38"
     },
-    "ovl-record": {
-      "fid": "7f8b7006a637457ea2bfa8541416cc65",
-      "share_id": "b00778225bfe",
-      "share_url": "https://pan.quark.cn/s/b00778225bfe",
-      "title": "ovl-record",
-      "package": "ovl-record",
-      "version": "1.0.0",
-      "created_at": "2026-12-11T13:57:43",
-      "updated_at": "2026-12-11T13:57:43"
-    },
     "picofly_fw": {
       "fid": "5402806c416b4625b768cb18e6074c25",
       "share_id": "13480562fe7f",
