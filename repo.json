@@ -258,10 +258,10 @@
             "title": "akira",
             "description": "PS4 & 5 串流工具",
             "author": "xlanor",
-            "version": "1.1.0-rc.2",
+            "version": "1.1.0-rc.3",
             "quark_url": "c7d23162a993",
             "github_url": "https://github.com/xlanor/akira",
-            "crc32": "635a718e",
+            "crc32": "4dce0518",
             "hasIcon": true
         },
         {
@@ -888,9 +888,9 @@
             "title": "番茄冻小说",
             "description": "第三方番茄小说",
             "author": "雨天rain",
-            "version": "2.9.877",
+            "version": "2.9.878",
             "quark_url": "3cc606d6c6d4",
-            "crc32": "75b3ea79",
+            "crc32": "7a6f0cc1",
             "github_url": "https://github.com/zys123444444-dotcom/zys123444444-dotcom.github.io",
             "hasIcon": true
         },
