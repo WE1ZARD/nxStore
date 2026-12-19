@@ -592,16 +592,6 @@
       "created_at": "2026-12-11T13:59:04",
       "updated_at": "2026-12-11T13:59:04"
     },
-    "sys-ticon": {
-      "fid": "d27e0fb43e484d3798faf6fa2ffcd673",
-      "share_id": "b8c996da52a6",
-      "share_url": "https://pan.quark.cn/s/b8c996da52a6",
-      "title": "sys-ticon",
-      "package": "sys-ticon",
-      "version": "1.0.10",
-      "created_at": "2026-12-11T13:59:09",
-      "updated_at": "2026-12-11T13:59:09"
-    },
     "sys-tune": {
       "fid": "db74a23614024b3ab0d418463264147b",
       "share_id": "f71ee36f6169",

@@ -168,19 +168,6 @@
             "hasIcon": false
         },
         {
-            "name": "sys-ticon",
-            "category": "sysmod",
-            "title": "sys-ticon",
-            "description": "自定义游戏标题, 封面, 版本号",
-            "author": "masagrator",
-            "version": "1.0.10",
-            "quark_url": "b8c996da52a6",
-            "crc32": "8c299f9e",
-            "notify": "要求重启生效",
-            "github_url": "https://github.com/masagrator/sys-ticon",
-            "hasIcon": false
-        },
-        {
             "name": "AIO",
             "category": "sys",
             "title": "AIO",
