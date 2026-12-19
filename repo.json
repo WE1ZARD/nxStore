@@ -296,10 +296,10 @@
             "title": "Breeze",
             "description": "金手指制作工具",
             "author": "tomvita",
-            "version": "beta129.08",
+            "version": "beta129.09",
             "quark_url": "4a5b747c5df3",
             "github_url": "https://github.com/tomvita/Breeze-Beta",
-            "crc32": "a55cdc02",
+            "crc32": "e3188ce7",
             "hasIcon": true
         },
         {
@@ -876,9 +876,9 @@
             "title": "红果冻",
             "description": "第三方红果短剧",
             "author": "雨天rain",
-            "version": "2.4.338",
+            "version": "2.4.340",
             "quark_url": "5d28e1334c4d",
-            "crc32": "60f2b747",
+            "crc32": "cc30de93",
             "github_url": "https://github.com/zys123444444-dotcom/zys123444444-dotcom.github.io",
             "hasIcon": true
         },
