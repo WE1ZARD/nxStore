@@ -803,9 +803,9 @@
             "title": "Switch Frame Tap",
             "description": "USB 串流录屏, 支持1080P 60FPS",
             "author": "TomasUribe",
-            "version": "0.7.27-beta3",
+            "version": "0.7.27-beta4",
             "quark_url": "1c721ff06351",
-            "crc32": "a0ac8d01",
+            "crc32": "ff811295",
             "github_url": "https://github.com/TomasUribe/switch-frame-tap",
             "hasIcon": true
         },
@@ -839,9 +839,9 @@
             "title": "TOMOD",
             "description": "游戏模组管理器",
             "author": "TOM",
-            "version": "4.4.3",
+            "version": "4.5.3",
             "quark_url": "82a442b0b098",
-            "crc32": "5d50e94b",
+            "crc32": "3ffb1192",
             "hasIcon": true
         },
         {
