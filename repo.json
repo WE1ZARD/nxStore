@@ -43,10 +43,10 @@
             "title": "SaltyNX",
             "description": "FPS核心依赖",
             "author": "masagrator",
-            "version": "2.1.4",
+            "version": "2.1.5",
             "quark_url": "45e8ffa0f1f2",
             "github_url": "https://github.com/we1zard/SaltyNX",
-            "crc32": "1b7ff853",
+            "crc32": "54656b7c",
             "notify": "要求重启生效",
             "hasIcon": false
         },
