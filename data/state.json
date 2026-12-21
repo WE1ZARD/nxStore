@@ -237,10 +237,10 @@
       "uploaded_at": "2026-12-18T03:10:24"
     },
     "WIZBOX": {
-      "crc32": "a690997f",
-      "size": 1466762,
-      "md5": "580c6bd1dd5da315ca1528938648e0a8",
-      "uploaded_at": "2026-12-18T08:59:22"
+      "crc32": "90ec445d",
+      "size": 1475644,
+      "md5": "61f6acd456f1d0f54bc23fab9a2aa3b6",
+      "uploaded_at": "2026-12-21T02:45:16"
     },
     "Warmboot-Extractor": {
       "crc32": "5a58a9af",
@@ -351,10 +351,10 @@
       "uploaded_at": "2026-12-17T04:00:18"
     },
     "switch-frame-tap": {
-      "crc32": "ff811295",
-      "size": 4704183,
-      "md5": "6f616bf8a3b590a22e65b81f28669e76",
-      "uploaded_at": "2026-12-20T17:37:34"
+      "crc32": "7089b243",
+      "size": 4704373,
+      "md5": "c8f362486ab111c7a8c5798744f6e335",
+      "uploaded_at": "2026-12-21T02:45:21"
     },
     "switchfin": {
       "crc32": "57337857",
