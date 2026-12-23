@@ -490,10 +490,10 @@
             "title": "WIZBOX",
             "description": "魔盒助手",
             "author": "WE1ZARD",
-            "version": "3.0.1",
+            "version": "3.0.2",
             "quark_url": "89dbf07ab371",
             "github_url": "https://github.com/WE1ZARD/WIZBOX",
-            "crc32": "90ec445d",
+            "crc32": "a0eb1bda",
             "hasIcon": true
         },
         {
@@ -876,9 +876,9 @@
             "title": "红果冻",
             "description": "第三方红果短剧",
             "author": "雨天rain",
-            "version": "2.4.360",
+            "version": "2.4.361",
             "quark_url": "5d28e1334c4d",
-            "crc32": "71359773",
+            "crc32": "30810363",
             "github_url": "https://github.com/zys123444444-dotcom/zys123444444-dotcom.github.io",
             "hasIcon": true
         },
