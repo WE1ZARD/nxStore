@@ -258,10 +258,10 @@
             "title": "akira",
             "description": "PS4 & 5 串流工具",
             "author": "xlanor",
-            "version": "1.1.0",
+            "version": "1.2.0-rc.1",
             "quark_url": "c7d23162a993",
             "github_url": "https://github.com/xlanor/akira",
-            "crc32": "416b8899",
+            "crc32": "acbd8a2f",
             "hasIcon": true
         },
         {
