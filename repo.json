@@ -839,9 +839,9 @@
             "title": "TOMOD",
             "description": "游戏模组管理器",
             "author": "TOM",
-            "version": "4.5.3",
+            "version": "4.5.4",
             "quark_url": "82a442b0b098",
-            "crc32": "3ffb1192",
+            "crc32": "129395d2",
             "hasIcon": true
         },
         {
@@ -928,10 +928,10 @@
             "title": "KomaNX",
             "description": "为 Nintendo Switch 打造的本地与在线漫画阅读器",
             "author": "阿斗",
-            "crc32": "feef2067",
+            "crc32": "e03ba750",
             "quark_url": "74561302c237",
-            "github_url": "https://github.com/adou71007-stack/KomaNX",
-            "version": "2.0.0",
+            "github_url": "https://gitlab.com/komanx-dev/KomaNX",
+            "version": "2.2.0",
             "hasIcon": true
         },
         {
