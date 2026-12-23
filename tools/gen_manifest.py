@@ -127,6 +127,8 @@ def externally_hosted(data) -> bool:
 
 GITHUB_API = "https://api.github.com"
 GITHUB_WEB_BASE = "https://github.com"
+GITLAB_WEB_BASE = "https://gitlab.com"
+GITLAB_WEB_HOSTS = {"gitlab.com", "www.gitlab.com"}
 HTTP_UA = "wizbox-nxstore-gen-manifest/1.0"
 # release 刚建好时资产可能尚未上传完或尚未在 API 可见: 此时查到的是一个资产
 # 为空的 release。按这些间隔退避重查, 避免把「资产还没出现」当成「不存在」。
@@ -143,6 +145,12 @@ def is_github_base(web_base) -> bool:
     """站点根是否为 github.com (决定 API 端点与 token 用法)."""
     return (web_base or "").rstrip("/").lower() in (
         GITHUB_WEB_BASE, "http://github.com")
+
+
+def is_gitlab_base(web_base) -> bool:
+    """站点根是否为 gitlab.com (决定 API v4 端点)."""
+    host = urllib.parse.urlsplit((web_base or "").strip()).hostname or ""
+    return host.lower() in GITLAB_WEB_HOSTS
 
 
 def release_api_base(web_base) -> str:
@@ -291,13 +299,38 @@ def github_auth_hint() -> str:
     return "；私有仓库请配置 GH_TOKEN"
 
 
+def gitlab_repo_of(parsed):
+    """解析 GitLab 仓库/release 地址为 (kind, target, pin, web_base).
+
+    项目路径保留子组 (group/sub/repo), 忽略 `/-/...` 路由及 `.git` 后缀;
+    钉定 tag 来自 `/-/releases/<tag>` (含其下 /downloads/... 路径)."""
+    parts = [p for p in parsed.path.split("/") if p]
+    web_base = "%s://%s" % (parsed.scheme, parsed.netloc)
+    if "-" in parts:
+        marker = parts.index("-")
+        project, route = parts[:marker], parts[marker + 1:]
+    else:
+        project, route = parts, []
+    if len(project) < 2:
+        return None
+    if project[-1].lower().endswith(".git"):
+        project[-1] = project[-1][:-4]
+    if not project[-1]:
+        return None
+    pin = None
+    if len(route) >= 2 and route[0] == "releases" and route[1]:
+        pin = route[1]
+    return ("repo", "/".join(project), pin, web_base)
+
+
 def github_repo_of(data):
     """解析 github_url (兼容 github 字段别名) 为 (kind, target, pin, web_base):
     ('direct', 资产直链, tag, None) / ('repo', owner/repo, 钉定tag或None, 站点根) / None.
 
-    支持 github.com 与 Gitea/Forgejo 实例 (如 git.nextendo.network) 的
-    release 地址/资产直链, 资产按包名 {name} 匹配; github_url 为 true 时按
-    {author}/{name} 推导 GitHub 仓库, 仅当包名与仓库名相同时可用 (如 SaltyNX)."""
+    支持 github.com、GitLab (gitlab.com) 与 Gitea/Forgejo 实例 (如
+    git.nextendo.network) 的 release 地址/资产直链, 资产按包名 {name} 匹配;
+    github_url 为 true 时按 {author}/{name} 推导 GitHub 仓库, 仅当包名与
+    仓库名相同时可用 (如 SaltyNX)."""
     v = data.get("github_url")
     if is_empty(v) and data.get("github") is True:
         v = True  # 别名: github: true == github_url: true
@@ -310,6 +343,10 @@ def github_repo_of(data):
             s = s.split("?", 1)[0].split("#", 1)[0].rstrip("/")
             parsed = urllib.parse.urlsplit(s)
             parts = [p for p in parsed.path.split("/") if p]
+            web_base = "%s://%s" % (parsed.scheme, parsed.netloc)
+            if (parsed.scheme in ("http", "https") and parsed.hostname
+                    and is_gitlab_base(web_base)):
+                return gitlab_repo_of(parsed)
             if (parsed.scheme in ("http", "https") and parsed.hostname
                     and len(parts) >= 2):
                 pin = None
@@ -457,6 +494,81 @@ def compare_versions(a, b):
     return 0
 
 
+def _gitlab_link_asset(link):
+    """GitLab release link -> (name, url, id); 无下载地址返回 None."""
+    url = link.get("direct_asset_url") or link.get("url")
+    if not url:
+        return None
+    name = link.get("name") or urllib.parse.unquote(
+        urllib.parse.urlsplit(url).path.rstrip("/").rsplit("/", 1)[-1])
+    return (name, url, link.get("id"))
+
+
+def _gitlab_release(rel):
+    """GitLab release -> (tag, [(name, url, id), ...], notes)."""
+    assets = rel.get("assets")
+    links = assets.get("links") if isinstance(assets, dict) else None
+    out = []
+    for link in links if isinstance(links, list) else []:
+        if not isinstance(link, dict):
+            continue
+        asset = _gitlab_link_asset(link)
+        if asset is not None:
+            out.append(asset)
+    return (rel.get("tag_name", ""), out, rel.get("description") or "")
+
+
+def gitlab_latest_assets(repo, pin=None, name=None, pattern=None,
+                         web_base=GITLAB_WEB_BASE):
+    """查询 GitLab release (API v4) 的 (tag, 资产列表, notes). 失败返回 None."""
+    api_base = (web_base or GITLAB_WEB_BASE).rstrip("/") + "/api/v4"
+    project = urllib.parse.quote(repo, safe="")
+    if pin:
+        api_url = "%s/projects/%s/releases/%s" % (
+            api_base, project, urllib.parse.quote(pin, safe=""))
+    else:
+        api_url = "%s/projects/%s/releases?per_page=30" % (api_base, project)
+    try:
+        req = github_request(api_url)
+        with urllib.request.urlopen(req, timeout=60) as r:
+            data = json.load(r)
+    except Exception:
+        print("gitlab %s: release 查询失败 (API 或网络): %s" % (repo, api_base),
+              file=sys.stderr)
+        return None
+    if pin:
+        if isinstance(data, list):
+            rel = next((item for item in data if isinstance(item, dict)
+                        and item.get("tag_name") == pin), None)
+            if rel is None and data and isinstance(data[0], dict):
+                rel = data[0]
+        elif isinstance(data, dict):
+            rel = data
+        else:
+            rel = None
+        if rel is None:
+            print("gitlab %s: 未找到 release %s" % (repo, pin), file=sys.stderr)
+            return None
+        return _gitlab_release(rel)
+    if not isinstance(data, list) or not data:
+        print("gitlab %s: 仓库没有 release" % repo, file=sys.stderr)
+        return None
+    releases = [_gitlab_release(item) for item in data if isinstance(item, dict)]
+    if not releases:
+        print("gitlab %s: 仓库没有 release" % repo, file=sys.stderr)
+        return None
+    rel = releases[0]
+    # 最新一条资产为空 = 可能还在上传, 保留原 release 让上层退避重查
+    if name and rel[1]:
+        for candidate in releases:
+            if github_pick_asset(
+                    [{"name": n} for n, _, _ in candidate[1]],
+                    name, pattern, strict=True):
+                rel = candidate
+                break
+    return rel
+
+
 def github_latest_assets(repo, pin=None, name=None, pattern=None,
                          web_base=GITHUB_WEB_BASE):
     """查询 release 的 (tag, 资产列表 [(name, url, id), ...], notes).
@@ -466,9 +578,12 @@ def github_latest_assets(repo, pin=None, name=None, pattern=None,
     多应用共用一个仓库时, 「最新」按包名筛选: 取最新一条含有 {name} 匹配资产的
     release (strict 匹配, 不接受同扩展名兜底); 最新一条资产为空时仍返回它,
     交给 github_release_asset 的退避重查等待资产上传.
-    web_base 非 github.com 时走 Gitea/Forgejo 的 /api/v1 端点.
+    web_base 非 github.com 时走 Gitea/Forgejo 的 /api/v1 端点; gitlab.com 走
+    GitLab 的 /api/v4 端点.
     GitHub 优先 API; 遇限流/失败时回落 HTML (不消耗 API 配额, 但拿不到更新内容,
     notes 返回 None). 完全失败返回 None。"""
+    if is_gitlab_base(web_base):
+        return gitlab_latest_assets(repo, pin, name, pattern, web_base)
     api_base = release_api_base(web_base)
     is_github = is_github_base(web_base)
     if pin:
@@ -1371,8 +1486,7 @@ def process_upload(root: str, dry_run: bool):
             res = github_repo_of(gdata)
             norm = None
             if res and res[0] == "repo":
-                if (isinstance(gdata.get("github_url"), str)
-                        and "/releases/tag/" in str(gdata["github_url"])):
+                if res[2] and isinstance(gdata.get("github_url"), str):
                     norm = str(gdata["github_url"]).split("?", 1)[0].rstrip("/")
                 else:
                     norm = res[3].rstrip("/") + "/" + res[1]
