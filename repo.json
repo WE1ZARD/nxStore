@@ -296,10 +296,10 @@
             "title": "Breeze",
             "description": "金手指制作工具",
             "author": "tomvita",
-            "version": "beta129.10",
+            "version": "beta129.11",
             "quark_url": "4a5b747c5df3",
             "github_url": "https://github.com/tomvita/Breeze-Beta",
-            "crc32": "b17f5566",
+            "crc32": "2ad54dee",
             "hasIcon": true
         },
         {
@@ -490,10 +490,10 @@
             "title": "WIZBOX",
             "description": "魔盒助手",
             "author": "WE1ZARD",
-            "version": "3.0.3",
+            "version": "3.0.4",
             "quark_url": "89dbf07ab371",
             "github_url": "https://github.com/WE1ZARD/WIZBOX",
-            "crc32": "5672a056",
+            "crc32": "e1daa19d",
             "hasIcon": true
         },
         {
@@ -841,7 +841,7 @@
             "author": "TOM",
             "version": "4.5.4",
             "quark_url": "82a442b0b098",
-            "crc32": "129395d2",
+            "crc32": "21a28431",
             "hasIcon": true
         },
         {
@@ -876,9 +876,9 @@
             "title": "红果冻",
             "description": "第三方红果短剧",
             "author": "雨天rain",
-            "version": "2.4.362",
+            "version": "2.4.363",
             "quark_url": "5d28e1334c4d",
-            "crc32": "e66ace05",
+            "crc32": "abde07a1",
             "github_url": "https://github.com/zys123444444-dotcom/zys123444444-dotcom.github.io",
             "hasIcon": true
         },

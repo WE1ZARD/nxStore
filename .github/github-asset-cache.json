@@ -13,8 +13,8 @@
             "asset_id": 864165600
         },
         "Breeze": {
-            "version": "beta129.10",
-            "asset_id": 908417054
+            "version": "beta129.11",
+            "asset_id": 933542542
         },
         "CommonProblemResolver": {
             "version": "0.3.4",
@@ -125,8 +125,8 @@
             "asset_id": 898512154
         },
         "WIZBOX": {
-            "version": "3.0.3",
-            "asset_id": 931802527
+            "version": "3.0.4",
+            "asset_id": 934578667
         },
         "Warmboot-Extractor": {
             "version": "1.1.0",
@@ -165,8 +165,8 @@
             "asset_id": 932840288
         },
         "hongguodong": {
-            "version": "2.4.362",
-            "asset_id": 925504472
+            "version": "2.4.363",
+            "asset_id": 934129631
         },
         "mangadex-reader": {
             "version": "1.0.4",
