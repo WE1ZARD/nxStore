@@ -125,8 +125,8 @@
             "asset_id": 898512154
         },
         "WIZBOX": {
-            "version": "3.0.2",
-            "asset_id": 925400056
+            "version": "3.0.3",
+            "asset_id": 931802527
         },
         "Warmboot-Extractor": {
             "version": "1.1.0",
@@ -189,8 +189,8 @@
             "asset_id": 893875227
         },
         "switch-frame-tap": {
-            "version": "0.7.27-beta6",
-            "asset_id": 922190693
+            "version": "0.7.27-beta7",
+            "asset_id": 931665969
         },
         "sys-clk": {
             "version": "3.5.1",

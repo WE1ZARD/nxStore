@@ -490,10 +490,10 @@
             "title": "WIZBOX",
             "description": "魔盒助手",
             "author": "WE1ZARD",
-            "version": "3.0.2",
+            "version": "3.0.3",
             "quark_url": "89dbf07ab371",
             "github_url": "https://github.com/WE1ZARD/WIZBOX",
-            "crc32": "a0eb1bda",
+            "crc32": "5672a056",
             "hasIcon": true
         },
         {
@@ -803,9 +803,9 @@
             "title": "Switch Frame Tap",
             "description": "USB 串流录屏, 支持1080P 60FPS",
             "author": "TomasUribe",
-            "version": "0.7.27-beta6",
+            "version": "0.7.27-beta7",
             "quark_url": "1c721ff06351",
-            "crc32": "4185d05d",
+            "crc32": "319b2c8d",
             "github_url": "https://github.com/TomasUribe/switch-frame-tap",
             "hasIcon": true
         },
