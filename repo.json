@@ -454,9 +454,9 @@
             "title": "Settings",
             "description": "设置助手",
             "author": "WE1ZARD",
-            "version": "3.6.1",
+            "version": "3.6.2",
             "quark_url": "74be93c20848",
-            "crc32": "d16c4037",
+            "crc32": "485772c2",
             "github_url": "https://github.com/WE1ZARD/Settings",
             "hasIcon": false
         },
