@@ -1,8 +1,8 @@
 {
     "packages": {
         "AIO": {
-            "version": "12.3.2",
-            "asset_id": 913719923
+            "version": "12.3.3",
+            "asset_id": 938839346
         },
         "ANIMEX": {
             "version": "2.1.6",
@@ -165,8 +165,8 @@
             "asset_id": 937554234
         },
         "hongguodong": {
-            "version": "2.4.363",
-            "asset_id": 934129631
+            "version": "2.4.364",
+            "asset_id": 938141378
         },
         "mangadex-reader": {
             "version": "1.0.4",
