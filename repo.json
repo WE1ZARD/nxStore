@@ -258,10 +258,10 @@
             "title": "akira",
             "description": "PS4 & 5 串流工具",
             "author": "xlanor",
-            "version": "1.2.0-rc.1",
+            "version": "1.2.0",
             "quark_url": "c7d23162a993",
             "github_url": "https://github.com/xlanor/akira",
-            "crc32": "acbd8a2f",
+            "crc32": "d52038f9",
             "hasIcon": true
         },
         {
@@ -502,9 +502,9 @@
             "title": "Arcane",
             "description": "特斯拉菜单增强版",
             "author": "WE1ZARD",
-            "version": "4.1.5",
+            "version": "4.1.7",
             "quark_url": "a0a30ba2e56f",
-            "crc32": "886951e0",
+            "crc32": "53ca4e77",
             "github_url": "https://github.com/WE1ZARD/arcane",
             "hasIcon": false
         },
