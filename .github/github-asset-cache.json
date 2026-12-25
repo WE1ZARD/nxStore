@@ -13,8 +13,8 @@
             "asset_id": 864165600
         },
         "Breeze": {
-            "version": "beta129.11",
-            "asset_id": 933542542
+            "version": "beta129.12",
+            "asset_id": 937861095
         },
         "CommonProblemResolver": {
             "version": "0.3.4",
@@ -189,8 +189,8 @@
             "asset_id": 893875227
         },
         "switch-frame-tap": {
-            "version": "0.7.27-beta7",
-            "asset_id": 931665969
+            "version": "0.7.27-beta8",
+            "asset_id": 937664633
         },
         "sys-clk": {
             "version": "3.5.1",

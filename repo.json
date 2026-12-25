@@ -296,10 +296,10 @@
             "title": "Breeze",
             "description": "金手指制作工具",
             "author": "tomvita",
-            "version": "beta129.11",
+            "version": "beta129.12",
             "quark_url": "4a5b747c5df3",
             "github_url": "https://github.com/tomvita/Breeze-Beta",
-            "crc32": "2ad54dee",
+            "crc32": "bcb702ae",
             "hasIcon": true
         },
         {
@@ -803,9 +803,9 @@
             "title": "Switch Frame Tap",
             "description": "USB 串流录屏, 支持1080P 60FPS",
             "author": "TomasUribe",
-            "version": "0.7.27-beta7",
+            "version": "0.7.27-beta8",
             "quark_url": "1c721ff06351",
-            "crc32": "319b2c8d",
+            "crc32": "bdd425b0",
             "github_url": "https://github.com/TomasUribe/switch-frame-tap",
             "hasIcon": true
         },
