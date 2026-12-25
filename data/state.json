@@ -27,10 +27,10 @@
       "uploaded_at": "2026-12-11T13:54:18"
     },
     "Breeze": {
-      "crc32": "2ad54dee",
-      "size": 9379441,
-      "md5": "0a5ca897ab93d33cdada9007f6e49487",
-      "uploaded_at": "2026-12-24T13:11:26"
+      "crc32": "bcb702ae",
+      "size": 9388396,
+      "md5": "d5c190e06a6e4888e7b1b28d4072ecce",
+      "uploaded_at": "2026-12-25T01:59:11"
     },
     "CommonProblemResolver": {
       "crc32": "422da61f",
@@ -351,10 +351,10 @@
       "uploaded_at": "2026-12-17T04:00:18"
     },
     "switch-frame-tap": {
-      "crc32": "319b2c8d",
-      "size": 4705163,
-      "md5": "afbf0c5b80abdc691798faa682d2151c",
-      "uploaded_at": "2026-12-24T02:20:42"
+      "crc32": "bdd425b0",
+      "size": 4705121,
+      "md5": "78d5d31cfccbaa65f40076c43ca31eb4",
+      "uploaded_at": "2026-12-25T01:59:16"
     },
     "switchfin": {
       "crc32": "57337857",
