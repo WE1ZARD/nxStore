@@ -249,16 +249,16 @@
       "uploaded_at": "2026-12-11T13:54:32"
     },
     "akira": {
-      "crc32": "acbd8a2f",
-      "size": 11986715,
-      "md5": "43493dc2cee3a1f96d952b9a2069d096",
-      "uploaded_at": "2026-12-23T21:45:19"
+      "crc32": "d52038f9",
+      "size": 11986351,
+      "md5": "faef032f753cdac19c7d12a06af1d1a1",
+      "uploaded_at": "2026-12-25T11:08:09"
     },
     "arcane": {
-      "crc32": "886951e0",
-      "size": 310766,
-      "md5": "742abe36113662dc524a6beb6418ab96",
-      "uploaded_at": "2026-12-12T13:03:40"
+      "crc32": "53ca4e77",
+      "size": 311171,
+      "md5": "e8e0bef40ac4b84c491a3adf5ea20088",
+      "uploaded_at": "2026-12-25T11:08:13"
     },
     "autoSAVE": {
       "crc32": "05ca0ac3",
