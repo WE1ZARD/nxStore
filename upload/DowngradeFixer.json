@@ -1,0 +1,11 @@
+{
+    "category": "sys",
+    "subcategory": "payloads",
+    "subcategory_cn": "负载工具",
+    "name": "DowngradeFixer",
+    "title": "Downgrade Fixer",
+    "description": "降级修复工具",
+    "author": "sthetix",
+    "quark_url": "d21f9f2f5ac3",
+    "github_url": "https://github.com/sthetix/DowngradeFixer"
+}

@@ -1,0 +1,17 @@
+U: atmosphere/contents/4200000000000010/exefs.nsp
+U: atmosphere/contents/4200000000000010/flags/boot2.flag
+U: atmosphere/contents/4200000000000010/toolbox.json
+U: switch/.overlays/RoomCircuit.ovl
+U: switch/RoomCircuit/.entrypoints-signed
+U: switch/RoomCircuit/INSTALL.zh-CN.txt
+U: switch/RoomCircuit/RoomCircuit.nro
+U: switch/RoomCircuit/licenses/Atmosphere-libs.txt
+U: switch/RoomCircuit/licenses/LANywhere.txt
+U: switch/RoomCircuit/licenses/TitleDB-MIT.txt
+U: switch/RoomCircuit/third_party/licenses/harfbuzz-COPYING
+U: switch/RoomCircuit/third_party/licenses/libjpeg-turbo-README.ijg
+U: switch/RoomCircuit/third_party/licenses/libnx-LICENSE.md
+U: switch/RoomCircuit/third_party/licenses/libsodium-LICENSE
+U: switch/RoomCircuit/third_party/licenses/libtesla-LICENSE.txt
+U: switch/RoomCircuit/third_party/licenses/switch-freetype/FTL.TXT
+U: switch/RoomCircuit/third_party/licenses/switch-freetype/GPLv2.TXT

@@ -1,0 +1,11 @@
+{
+    "category": "ovl",
+    "name": "RoomCircuit",
+    "title": "RoomCircuit",
+    "description": "私服联机插件",
+    "author": "SEc-123",
+    "quark_url": "d9bf7769d421",
+    "github_url": "https://github.com/SEc-123/Roomcircuit_lanywhere-selfhost",
+    "github_asset": "switch-online-integration.zip",
+    "notify": "要求重启生效, ldn_mitm 比较占用系统资源, 不用的时候建议关闭系统后台"
+}
