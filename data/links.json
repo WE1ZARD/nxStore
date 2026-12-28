@@ -711,7 +711,17 @@
       "version": "0.9.25",
       "created_at": "2026-12-27T09:00:02",
       "updated_at": "2026-12-27T09:00:02"
+    },
+    "WoPlay": {
+      "fid": "8804881c31ca4a6e83b8a76acd8a3c15",
+      "share_id": "b5a9a954072f",
+      "share_url": "https://pan.quark.cn/s/b5a9a954072f",
+      "title": "WoPlay",
+      "package": "WoPlay",
+      "version": "",
+      "created_at": "2026-12-28T07:36:53",
+      "updated_at": "2026-12-28T07:36:53"
     }
   },
-  "updated_at": "2026-12-27T09:00:02"
+  "updated_at": "2026-12-28T07:36:53"
 }
