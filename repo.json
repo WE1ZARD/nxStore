@@ -957,7 +957,7 @@
             "description": "GBAStation游戏模拟器的升级版, 支持多核心",
             "author": "beiklive",
             "version": "1.3.14",
-            "quark_url": "68f1218ca0bd",
+            "quark_url": "4026d101c373",
             "custom_dir": "/",
             "uninstall_dir": "/switch/WoPlay/WoPlay.nro",
             "hasIcon": true

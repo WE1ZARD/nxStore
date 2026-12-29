@@ -464,5 +464,16 @@
       "uploaded_at": "2026-12-29T01:33:21",
       "reconciled": true
     }
+  },
+  "external_sources": {
+    "woplay": {
+      "share_id": "b41c9c8de564",
+      "relative_path": "woplay/woplay本体/WoPlay-1.3.14-Switch.zip",
+      "file_name": "WoPlay-1.3.14-Switch.zip",
+      "updated_at": 1798431960707,
+      "size": 39737909,
+      "transferred_at": "2026-12-30T07:15:42",
+      "reconciled": true
+    }
   }
 }
