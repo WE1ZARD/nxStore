@@ -753,9 +753,9 @@
             "title": "Vita3K",
             "description": "PSV 模拟器",
             "author": "NaGaa95",
-            "version": "1.5.2",
+            "version": "1.5.3",
             "quark_url": "4076b5b79dfe",
-            "crc32": "b834b833",
+            "crc32": "9fb395ad",
             "github_url": "https://github.com/NaGaa95/Vita3K-nx",
             "hasIcon": true
         },
