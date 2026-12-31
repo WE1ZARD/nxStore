@@ -246,10 +246,10 @@
             "title": "akira",
             "description": "PS4 & 5 串流工具",
             "author": "xlanor",
-            "version": "1.2.0",
+            "version": "1.3.0-rc.2",
             "quark_url": "c7d23162a993",
             "github_url": "https://github.com/xlanor/akira",
-            "crc32": "d52038f9",
+            "crc32": "5c6341a2",
             "hasIcon": true
         },
         {
@@ -702,9 +702,9 @@
             "title": "ANIMEX",
             "description": "多源在线动漫影视播放器",
             "author": "凉菜LINKO",
-            "version": "2.1.6",
+            "version": "2.1.7",
             "quark_url": "9bd2508b1cd7",
-            "crc32": "43676e85",
+            "crc32": "a7621da6",
             "github_url": "https://github.com/cuijunhao20000307-web/-ANIMEX-Release",
             "hasIcon": true
         },
