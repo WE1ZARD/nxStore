@@ -904,10 +904,10 @@
             "title": "KomaNX",
             "description": "为 Nintendo Switch 打造的本地与在线漫画阅读器",
             "author": "阿斗",
-            "crc32": "e03ba750",
+            "crc32": "7ce31071",
             "quark_url": "74561302c237",
             "github_url": "https://gitlab.com/komanx-dev/KomaNX",
-            "version": "2.2.0",
+            "version": "2.3.0",
             "hasIcon": true
         },
         {
