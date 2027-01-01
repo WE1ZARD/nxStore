@@ -815,9 +815,9 @@
             "title": "TOMOD",
             "description": "游戏模组管理器",
             "author": "TOM",
-            "version": "4.5.7",
+            "version": "4.5.8",
             "quark_url": "82a442b0b098",
-            "crc32": "2a9a2749",
+            "crc32": "f7874074",
             "hasIcon": true
         },
         {
@@ -943,8 +943,8 @@
             "title": "RoomCircuit",
             "description": "私服联机插件",
             "author": "SEc-123",
-            "version": "0.9.30",
-            "crc32": "8614ef08",
+            "version": "0.9.32",
+            "crc32": "a363b8f2",
             "quark_url": "d9bf7769d421",
             "github_url": "https://github.com/SEc-123/Roomcircuit_lanywhere-selfhost",
             "notify": "要求重启生效, ldn_mitm 比较占用系统资源, 不用的时候建议关闭系统后台",
