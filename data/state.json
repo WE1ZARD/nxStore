@@ -463,6 +463,13 @@
       "md5": "7e6d22ee278ba34bcbcb7d0818cc8daf",
       "uploaded_at": "2027-01-01T22:34:53",
       "reconciled": true
+    },
+    "kaito-cheats": {
+      "crc32": "1cdb2ded",
+      "size": 717108,
+      "md5": "33c4c8b6dff29c0769217f03c89c6ad5",
+      "uploaded_at": "2027-01-02T01:51:01",
+      "reconciled": true
     }
   },
   "external_sources": {

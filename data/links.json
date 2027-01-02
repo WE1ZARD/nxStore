@@ -731,7 +731,27 @@
       "version": "20260921",
       "created_at": "2027-01-01T00:48:16",
       "updated_at": "2027-01-01T00:48:16"
+    },
+    "kaito-cheats": {
+      "fid": "e36db321afe5420aa1b38a7d9de08e20",
+      "share_id": "07694f655653",
+      "share_url": "https://pan.quark.cn/s/07694f655653",
+      "title": "怪盗助手",
+      "package": "kaito-cheats",
+      "version": "1.0.0",
+      "created_at": "2027-01-02T01:51:03",
+      "updated_at": "2027-01-02T01:51:03"
+    },
+    "michon": {
+      "fid": "e587818112654a3fa37a372fb459b204",
+      "share_id": "4c936f6af5ff",
+      "share_url": "https://pan.quark.cn/s/4c936f6af5ff",
+      "title": "michon",
+      "package": "michon",
+      "version": "",
+      "created_at": "2027-01-02T01:51:07",
+      "updated_at": "2027-01-02T01:51:07"
     }
   },
-  "updated_at": "2027-01-01T00:48:16"
+  "updated_at": "2027-01-02T01:51:07"
 }
