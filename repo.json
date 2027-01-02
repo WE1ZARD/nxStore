@@ -284,10 +284,10 @@
             "title": "Breeze",
             "description": "金手指制作工具",
             "author": "tomvita",
-            "version": "beta129.14",
+            "version": "beta129.15",
             "quark_url": "4a5b747c5df3",
             "github_url": "https://github.com/tomvita/Breeze-Beta",
-            "crc32": "2ae18224",
+            "crc32": "dc10405a",
             "hasIcon": true
         },
         {
@@ -753,9 +753,9 @@
             "title": "Vita3K",
             "description": "PSV 模拟器",
             "author": "NaGaa95",
-            "version": "1.5.3",
+            "version": "1.5.4",
             "quark_url": "4076b5b79dfe",
-            "crc32": "9fb395ad",
+            "crc32": "48fc1a45",
             "github_url": "https://github.com/NaGaa95/Vita3K-nx",
             "hasIcon": true
         },
