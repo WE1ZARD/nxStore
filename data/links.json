@@ -751,7 +751,17 @@
       "version": "",
       "created_at": "2027-01-02T01:51:07",
       "updated_at": "2027-01-02T01:51:07"
+    },
+    "JRcheats": {
+      "fid": "e587818112654a3fa37a372fb459b204",
+      "share_id": "f81dd7406cdd",
+      "share_url": "https://pan.quark.cn/s/f81dd7406cdd",
+      "title": "JRcheats",
+      "package": "JRcheats",
+      "version": "1.0.0",
+      "created_at": "2027-01-02T03:01:36",
+      "updated_at": "2027-01-02T03:01:36"
     }
   },
-  "updated_at": "2027-01-02T01:51:07"
+  "updated_at": "2027-01-02T03:01:36"
 }
