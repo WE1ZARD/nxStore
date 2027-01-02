@@ -431,9 +431,9 @@
             "title": "EdiZon Online",
             "description": "游戏作弊 - 在线下载版",
             "author": "星落尘降",
-            "version": "2.3.1",
+            "version": "2.4.0+DL-NEXT",
             "quark_url": "aeb7a317136e",
-            "crc32": "b716303e",
+            "crc32": "295f1dc7",
             "hasIcon": true
         },
         {
@@ -961,6 +961,32 @@
             "custom_dir": "/",
             "uninstall_dir": "/switch/WoPlay/WoPlay.nro",
             "hasIcon": true
+        },
+        {
+            "name": "kaito-cheats",
+            "category": "ovl",
+            "subcategory": "edizon",
+            "subcategory_cn": "游戏作弊工具",
+            "title": "怪盗助手",
+            "description": "游戏作弊 - 怪盗B",
+            "author": "怪盗B",
+            "version": "1.0.0",
+            "crc32": "1cdb2ded",
+            "quark_url": "e3924520fe97",
+            "hasIcon": false
+        },
+        {
+            "name": "JRcheats",
+            "category": "ovl",
+            "subcategory": "edizon",
+            "subcategory_cn": "游戏作弊工具",
+            "title": "JRcheats",
+            "description": "游戏作弊",
+            "author": "michon",
+            "version": "1.0.0",
+            "crc32": "ceb424f7",
+            "quark_url": "110ba6ea9ad2",
+            "hasIcon": false
         }
     ]
 }
